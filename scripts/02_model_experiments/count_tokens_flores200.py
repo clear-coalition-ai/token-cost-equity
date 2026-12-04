@@ -10,6 +10,7 @@ import google.genai
 import openai
 import pandas as pd
 #import tiktoken
+import requests
 from transformers import AutoTokenizer
 
 
@@ -25,13 +26,15 @@ os.chdir(PROJECT_ROOT)
 hf_models = pd.read_table("01_data_processed/hf_models_by_tokenizer.tsv")
 hf_model_list = hf_models["tokenizer_repo_id"].tolist()
 
-hf_remote_code_list = ["moonshotai/Kimi-K3"]
+hf_remote_code_list = ["moonshotai/Kimi-K3", "moonshotai/Kimi-K3.1-Pro"]
     # requires `trust_remote_code = True` to run
 
 openai_model_list = ["gpt-5", "gpt-6-astra"]
-anthropic_model_list = ["claude-opus-4-8", "claude-fable-5"]  
-google_model_list = ["gemini-3.1-pro-preview", "gemini-3.8-flash"]
-    
+anthropic_model_list = ["claude-opus-4-8", "claude-fable-5", "claude-opus-5-5", "claude-fable-5-2"]  
+google_model_list = ["gemini-3.1-pro-preview", "gemini-3.8-flash", "gemini-4-carbon"]
+xai_model_list = ["grok-4.7"]
+meta_model_list = ["muse-wonder-1.0"]
+
 
 # %% Read FLORES-200 dev data
 flores200_dev = pd.read_table("01_data_processed/flores200_dev.tsv")
@@ -53,6 +56,9 @@ if os.path.exists("02_output_model_experiments/flores200_token_counts.csv"):
     openai_model_list = list(set(openai_model_list) - set(model_list))
     anthropic_model_list = list(set(anthropic_model_list) - set(model_list))
     google_model_list = list(set(google_model_list) - set(model_list))
+    xai_model_list = list(set(xai_model_list) - set(model_list))
+    meta_model_list = list(set(meta_model_list) - set(model_list))
+
         # keep newly added models
 else:
     old_results_df = pd.DataFrame()
@@ -98,7 +104,6 @@ for model in hf_model_list:
 #        result_i = {"model": model, "file": file, "token_count": token_count}
 #        results.append(result_i)
 
-
 client = openai.OpenAI()
 for model in openai_model_list:
     print(f"Working on model: {model}") 
@@ -114,7 +119,6 @@ for model in openai_model_list:
         # Append results for this iteration in results list
         result_i = {"model": model, "file": file, "token_count": token_count}
         results.append(result_i)
-
 
 # Anthropic closed-source models
 client = anthropic.Anthropic()
@@ -146,6 +150,44 @@ for model in google_model_list:
         response = client.models.count_tokens(model = model, contents = text)
         token_count = response.total_tokens
         
+        # Append results for this iteration in results list
+        result_i = {"model": model, "file": file, "token_count": token_count}
+        results.append(result_i)
+
+# xAI closed-source models
+for model in xai_model_list:
+    print(f"Working on model: {model}")
+
+    for row_index, row_data in flores200_dev.iterrows():
+        file = row_data["file"]
+        text = row_data["text"]
+            
+        # Tokenize data
+        response = requests.post("https://api.x.ai/v1/tokenize-text",
+                                 headers = {"Authorization": f"Bearer {os.environ["XAI_API_KEY"]}"},
+                                 json = {"model": model, "text": text},
+                                 )
+        token_count = len(response.json()["token_ids"])
+
+        # Append results for this iteration in results list
+        result_i = {"model": model, "file": file, "token_count": token_count}
+        results.append(result_i)
+    
+# Meta closed-source models
+for model in meta_model_list:
+    print(f"Working on model: {model}")
+
+    for row_index, row_data in flores200_dev.iterrows():
+        file = row_data["file"]
+        text = row_data["text"]
+            
+        # Tokenize data
+        response = requests.post("https://api.meta.ai/v1/responses/input_tokens",
+                                 headers = {"Authorization": f"Bearer {os.environ["META_API_KEY"]}"},
+                                 json = {"model": model, "input": text},
+                                 )
+        token_count = response.json()["input_tokens"]
+
         # Append results for this iteration in results list
         result_i = {"model": model, "file": file, "token_count": token_count}
         results.append(result_i)
@@ -182,6 +224,3 @@ for c in flores200_token_counts_langinfo.columns:
 
 flores200_token_counts_langinfo.to_csv("02_output_model_experiments/flores200_token_counts_langinfo.csv", index = False)
 
-
-# TODO: try roundtrip tokenization to make sure the text is tokenized correctly (for deepseek llama issue, UNK tokens)
-# TODO: pin version for Hugging Face models with trust_remote_code = True

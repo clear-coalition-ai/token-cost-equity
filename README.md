@@ -38,8 +38,10 @@ Analytical results can be reproduced as follows:
 ANTHROPIC_API_KEY = [your key here] 
 GEMINI_API_KEY = [your key here]
 HF_TOKEN = [your key here]
+META_API_KEY = [your key here]
 OPENAI_API_KEY = [your key here]
 PROJECT_ROOT = [your filepath here]
+XAI_API_KEY = [your key here]
 ```
 2. Download the data files listed in `00_data_raw/README.md`
 3. Place the data files in the appropriate subfolders within `00_data_raw`

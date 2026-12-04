@@ -4,11 +4,8 @@
 import os
 
 # Third-party libraries
-#import anthropic
 from dotenv import load_dotenv
-#import google.genai
 import pandas as pd
-#import tiktoken
 from transformers import AutoTokenizer
 
 
@@ -24,7 +21,7 @@ os.chdir(PROJECT_ROOT)
 hf_models = pd.read_table("01_data_processed/hf_models_by_tokenizer.tsv")
 hf_model_list = hf_models["tokenizer_repo_id"].tolist()
 
-hf_remote_code_list = ["moonshotai/Kimi-K3"]
+hf_remote_code_list = ["moonshotai/Kimi-K3", "moonshotai/Kimi-K3.1-Pro"]
     # requires `trust_remote_code = True` to run
 
 results = []
@@ -34,7 +31,6 @@ for model in hf_model_list:
         tokenizer = AutoTokenizer.from_pretrained(model, trust_remote_code = True)
     else:
         tokenizer = AutoTokenizer.from_pretrained(model)
-    #tokenizer = AutoTokenizer.from_pretrained(model)
 
     vocab_size1 = tokenizer.vocab_size
     vocab_size2 = len(tokenizer)
