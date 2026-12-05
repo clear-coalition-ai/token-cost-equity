@@ -8,3 +8,4 @@
 !01_data_processed/.gitkeep
 
 .env
+src/__pycache__

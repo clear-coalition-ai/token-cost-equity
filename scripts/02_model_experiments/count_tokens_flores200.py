@@ -9,7 +9,6 @@ from dotenv import load_dotenv
 import google.genai
 import openai
 import pandas as pd
-#import tiktoken
 import requests
 from transformers import AutoTokenizer
 
@@ -24,16 +23,18 @@ os.chdir(PROJECT_ROOT)
 
 # %% Lists of tokenizers to use
 hf_models = pd.read_table("01_data_processed/hf_models_by_tokenizer.tsv")
-hf_model_list = hf_models["tokenizer_repo_id"].tolist()
+hf_model_list = hf_models["model_repo_id"].tolist()
 
 hf_remote_code_list = ["moonshotai/Kimi-K3", "moonshotai/Kimi-K3.1-Pro"]
     # requires `trust_remote_code = True` to run
 
-openai_model_list = ["gpt-5", "gpt-6-astra"]
-anthropic_model_list = ["claude-opus-4-8", "claude-fable-5", "claude-opus-5-5", "claude-fable-5-2"]  
-google_model_list = ["gemini-3.1-pro-preview", "gemini-3.8-flash", "gemini-4-carbon"]
-xai_model_list = ["grok-4.7"]
-meta_model_list = ["muse-wonder-1.0"]
+closed_models = pd.read_csv("00_data_raw/model_lists/closed_models.csv")
+
+anthropic_model_list = closed_models.loc[closed_models["organization"] == "anthropic", "model_name"].to_list()
+google_model_list =    closed_models.loc[closed_models["organization"] == "google",    "model_name"].to_list()
+meta_model_list =      closed_models.loc[closed_models["organization"] == "meta",      "model_name"].to_list()
+openai_model_list =    closed_models.loc[closed_models["organization"] == "openai",    "model_name"].to_list()
+xai_model_list =       closed_models.loc[closed_models["organization"] == "xai",       "model_name"].to_list()
 
 
 # %% Read FLORES-200 dev data
@@ -53,12 +54,11 @@ if os.path.exists("02_output_model_experiments/flores200_token_counts.csv"):
             # drop eliminated models from data
 
     hf_model_list = list(set(hf_model_list) - set(model_list))
-    openai_model_list = list(set(openai_model_list) - set(model_list))
     anthropic_model_list = list(set(anthropic_model_list) - set(model_list))
     google_model_list = list(set(google_model_list) - set(model_list))
-    xai_model_list = list(set(xai_model_list) - set(model_list))
     meta_model_list = list(set(meta_model_list) - set(model_list))
-
+    openai_model_list = list(set(openai_model_list) - set(model_list))
+    xai_model_list = list(set(xai_model_list) - set(model_list))
         # keep newly added models
 else:
     old_results_df = pd.DataFrame()
@@ -82,39 +82,6 @@ for model in hf_model_list:
         # Tokenize data
         tokens = tokenizer.encode(text)
         token_count = len(tokens)
-        
-        # Append results for this iteration in results list
-        result_i = {"model": model, "file": file, "token_count": token_count}
-        results.append(result_i)
-
-# OpenAI closed-source models
-#for model in openai_model_list:
-#    print(f"Working on model: {model}") 
-#    tokenizer = tiktoken.encoding_for_model(model)
-#
-#    for row_index, row_data in flores200_dev.iterrows():
-#        file = row_data["file"]
-#        text = row_data["text"]
-#                
-#        # Tokenize data
-#        tokens = tokenizer.encode(text)
-#        token_count = len(tokens)
-#        
-#        # Append results for this iteration in results list
-#        result_i = {"model": model, "file": file, "token_count": token_count}
-#        results.append(result_i)
-
-client = openai.OpenAI()
-for model in openai_model_list:
-    print(f"Working on model: {model}") 
-
-    for row_index, row_data in flores200_dev.iterrows():
-        file = row_data["file"]
-        text = row_data["text"]
-                
-        # Tokenize data
-        response = client.responses.input_tokens.count(model = model, input = text)
-        token_count = response.input_tokens
         
         # Append results for this iteration in results list
         result_i = {"model": model, "file": file, "token_count": token_count}
@@ -154,25 +121,6 @@ for model in google_model_list:
         result_i = {"model": model, "file": file, "token_count": token_count}
         results.append(result_i)
 
-# xAI closed-source models
-for model in xai_model_list:
-    print(f"Working on model: {model}")
-
-    for row_index, row_data in flores200_dev.iterrows():
-        file = row_data["file"]
-        text = row_data["text"]
-            
-        # Tokenize data
-        response = requests.post("https://api.x.ai/v1/tokenize-text",
-                                 headers = {"Authorization": f"Bearer {os.environ["XAI_API_KEY"]}"},
-                                 json = {"model": model, "text": text},
-                                 )
-        token_count = len(response.json()["token_ids"])
-
-        # Append results for this iteration in results list
-        result_i = {"model": model, "file": file, "token_count": token_count}
-        results.append(result_i)
-    
 # Meta closed-source models
 for model in meta_model_list:
     print(f"Working on model: {model}")
@@ -192,6 +140,42 @@ for model in meta_model_list:
         result_i = {"model": model, "file": file, "token_count": token_count}
         results.append(result_i)
 
+# OpenAI closed-source models
+client = openai.OpenAI()
+for model in openai_model_list:
+    print(f"Working on model: {model}") 
+
+    for row_index, row_data in flores200_dev.iterrows():
+        file = row_data["file"]
+        text = row_data["text"]
+                
+        # Tokenize data
+        response = client.responses.input_tokens.count(model = model, input = text)
+        token_count = response.input_tokens
+        
+        # Append results for this iteration in results list
+        result_i = {"model": model, "file": file, "token_count": token_count}
+        results.append(result_i)
+
+# xAI closed-source models
+for model in xai_model_list:
+    print(f"Working on model: {model}")
+
+    for row_index, row_data in flores200_dev.iterrows():
+        file = row_data["file"]
+        text = row_data["text"]
+            
+        # Tokenize data
+        response = requests.post("https://api.x.ai/v1/tokenize-text",
+                                 headers = {"Authorization": f"Bearer {os.environ["XAI_API_KEY"]}"},
+                                 json = {"model": model, "text": text},
+                                 )
+        token_count = len(response.json()["token_ids"])
+
+        # Append results for this iteration in results list
+        result_i = {"model": model, "file": file, "token_count": token_count}
+        results.append(result_i)
+    
 # Create results DataFrame
 new_results_df = pd.DataFrame(data = results)
 flores200_token_counts = pd.concat(objs = [old_results_df, new_results_df], ignore_index = True)
