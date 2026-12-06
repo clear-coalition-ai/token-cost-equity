@@ -3,10 +3,10 @@ anthropic,claude-opus-4-8,
 anthropic,claude-opus-5-5,
 anthropic,claude-fable-5,
 anthropic,claude-fable-5-2,
-google,gemini-3.1-pro-preview,200019
-google,gemini-3.8-flash,200019
-google,gemini-4-carbon,200019
+google,gemini-3.1-pro-preview,262144
+google,gemini-3.8-flash,262144
+google,gemini-4-carbon,262144
 meta,muse-wonder-1.0,
-openai,gpt-5,262144
+openai,gpt-5,200019
 openai,gpt-6-astra,
 xai,grok-4.7,
