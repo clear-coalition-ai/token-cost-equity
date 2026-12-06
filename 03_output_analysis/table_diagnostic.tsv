@@ -1,0 +1,61 @@
+model	ratio_jump_max	ratio_jump_max_iso_script	ratio_jump_max_name	ratio_jump_max_rank	first_lang_B_iso_script	first_lang_B_name	first_lang_B_rank	count_sub2	pct_sub2
+facebook/nllb-moe-54b	0.6	sat_Olck	Santali	160				194	96.0
+facebook/nllb-200-3.3B	0.6	sat_Olck	Santali	160				194	96.0
+gemini-4-carbon	0.9	bod_Tibt	Tibetan	108	mya_Mymr	Myanmar (Burmese)	63.0	137	67.0
+google/gemma-3-4b-it	1.0	sat_Olck	Santali	160	ory_Orya	Odia	75.0	151	74.0
+google/gemma-4-E2B-it	1.0	sat_Olck	Santali	160	ory_Orya	Odia	75.0	151	74.0
+google/gemma-4-31B-it	1.0	sat_Olck	Santali	160	ory_Orya	Odia	75.0	151	74.0
+gemini-3.1-pro-preview	1.0	sat_Olck	Santali	160	ory_Orya	Odia	75.0	151	74.0
+gemini-3.8-flash	1.0	sat_Olck	Santali	160	ory_Orya	Odia	75.0	151	74.0
+google/gemma-4-E4B-it	1.0	sat_Olck	Santali	160	ory_Orya	Odia	75.0	151	74.0
+deepseek-ai/DeepSeek-V4-Pro-0813	2.1	tzm_Tfng	Central Atlas Tamazight	174	npi_Deva	Nepali	43.0	67	33.0
+deepseek-ai/DeepSeek-V4.1-Flash	2.1	tzm_Tfng	Central Atlas Tamazight	174	npi_Deva	Nepali	43.0	67	33.0
+ibm-granite/granite-4.2-30b	2.1	shn_Mymr	Shan	173	pes_Arab	Iranian Persian	25.0	64	32.0
+allenai/Olmo-3.1-32B-Instruct	2.2	kat_Geor	Georgian	48	pes_Arab	Iranian Persian	25.0	58	29.0
+ibm-granite/granite-4.1-8b	2.2	kat_Geor	Georgian	48	pes_Arab	Iranian Persian	25.0	58	29.0
+ibm-granite/granite-4.1-3b	2.2	kat_Geor	Georgian	48	pes_Arab	Iranian Persian	25.0	58	29.0
+allenai/Olmo-3-1125-32B	2.2	kat_Geor	Georgian	48	pes_Arab	Iranian Persian	25.0	58	29.0
+meta-llama/Llama-3.2-3B-Instruct	2.2	kat_Geor	Georgian	48	heb_Hebr	Hebrew	32.0	82	40.0
+microsoft/phi-4	2.2	kat_Geor	Georgian	48	pes_Arab	Iranian Persian	25.0	58	29.0
+meta-llama/Llama-3.3-70B-Instruct	2.2	kat_Geor	Georgian	48	heb_Hebr	Hebrew	32.0	82	40.0
+reflection/Beam-1.0-501B-A23B	2.3	ell_Grek	Greek	26	ell_Grek	Greek	26.0	81	40.0
+XiaomiMiMo/MiMo-V2.6-Pro-RL	2.3	ell_Grek	Greek	26	ell_Grek	Greek	26.0	81	40.0
+deepseek-ai/DeepSeek-R1-Distill-Qwen-7B	2.3	ell_Grek	Greek	26	ell_Grek	Greek	26.0	81	40.0
+Qwen/Qwen3-8B	2.3	ell_Grek	Greek	26	ell_Grek	Greek	26.0	81	40.0
+MiniMaxAI/MiniMax-M3.1-Flash	2.4	hye_Armn	Armenian	55	ell_Grek	Greek	26.0	56	28.0
+CohereLabs/aya-expanse-8b	2.6	mal_Mlym	Malayalam	58	tha_Thai	Thai	29.0	116	57.0
+CohereLabs/c4ai-command-a-03-2025	2.6	mal_Mlym	Malayalam	58	tha_Thai	Thai	29.0	116	57.0
+CohereLabs/c4ai-command-r-08-2024	2.6	mal_Mlym	Malayalam	58	tha_Thai	Thai	29.0	116	57.0
+moonshotai/Kimi-K3.1-Pro	2.8	tzm_Tfng	Central Atlas Tamazight	174	vie_Latn	Vietnamese	16.0	30	15.0
+tiiuae/Falcon3-7B-Instruct	2.8	bod_Tibt	Tibetan	108				62	31.0
+claude-opus-4-8	3.0	sat_Olck	Santali	160	mal_Mlym	Malayalam	58.0	134	66.0
+claude-fable-5-2	3.0	sat_Olck	Santali	160	mal_Mlym	Malayalam	58.0	134	66.0
+claude-opus-5-5	3.0	sat_Olck	Santali	160	mal_Mlym	Malayalam	58.0	134	66.0
+claude-fable-5	3.0	sat_Olck	Santali	160	mal_Mlym	Malayalam	58.0	134	66.0
+mistralai/Mistral-Large-4-1T-A52B	3.2	sat_Olck	Santali	160	sat_Olck	Santali	160.0	155	76.0
+skt/A.X-K2	3.3	tam_Taml	Tamil	47	ukr_Cyrl	Ukrainian	18.0	31	15.0
+CohereLabs/command-a-plus-05-2026-bf16	3.3	mya_Mymr	Myanmar (Burmese)	63	kat_Geor	Georgian	48.0	109	54.0
+zai-org/GLM-5.3	3.6	ory_Orya	Odia	75	tha_Thai	Thai	29.0	76	37.0
+muse-wonder-1.0	3.6	ory_Orya	Odia	75	tam_Taml	Tamil	47.0	133	66.0
+meta-llama/Llama-4-Scout-17B-16E-Instruct	3.7	ory_Orya	Odia	75	tam_Taml	Tamil	47.0	131	65.0
+meta-models/Muse-Spark-Open-816B-A42B	3.7	ory_Orya	Odia	75	tam_Taml	Tamil	47.0	131	65.0
+meta-models/Muse-Glimmer-30B	3.7	ory_Orya	Odia	75	tam_Taml	Tamil	47.0	131	65.0
+Qwen/Qwen3.8-27B	4.3	sat_Olck	Santali	160	kat_Geor	Georgian	48.0	93	46.0
+Qwen/Qwen3.6-35B-A3B	4.3	sat_Olck	Santali	160	hin_Deva	Hindi	34.0	92	45.0
+utter-project/EuroLLM-9B	4.4	mal_Mlym	Malayalam	58	tha_Thai	Thai	29.0	131	65.0
+openai/gpt-oss-20b	4.6	sat_Olck	Santali	160	mya_Mymr	Myanmar (Burmese)	63.0	158	78.0
+gpt-5	4.6	sat_Olck	Santali	160	mya_Mymr	Myanmar (Burmese)	63.0	158	78.0
+gpt-6-astra	4.6	sat_Olck	Santali	160	mya_Mymr	Myanmar (Burmese)	63.0	158	78.0
+grok-4.7	4.7	sat_Olck	Santali	160	mal_Mlym	Malayalam	58.0	120	59.0
+meta-llama/Llama-2-7b-hf	4.7	tel_Telu	Telugu	59	kor_Hang	Korean	17.0	97	48.0
+LGAI-EXAONE/K-EXAONE-2.0-750B-A37B	4.8	mya_Mymr	Myanmar (Burmese)	63	ell_Grek	Greek	26.0	38	19.0
+sarvamai/sarvam-105b	7.2	tha_Thai	Thai	29	jpn_Jpan	Japanese	4.0	138	68.0
+CohereLabs/tiny-aya-base	8.3	kat_Geor	Georgian	48	tha_Thai	Thai	29.0	127	63.0
+LiquidAI/LFM3-1.7B	8.5	lao_Laoo	Lao	82	tam_Taml	Tamil	47.0	105	52.0
+nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4	11.6	khm_Khmr	Khmer	68	mya_Mymr	Myanmar (Burmese)	63.0	113	56.0
+sarvamai/sarvam-m	11.6	khm_Khmr	Khmer	68	mya_Mymr	Myanmar (Burmese)	63.0	113	56.0
+mistralai/Ministral-3-8B-Instruct-2512	11.6	khm_Khmr	Khmer	68	mya_Mymr	Myanmar (Burmese)	63.0	113	56.0
+nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-NVFP4	11.6	khm_Khmr	Khmer	68	mya_Mymr	Myanmar (Burmese)	63.0	113	56.0
+swiss-ai/Apertus-v1.5-70B	11.6	khm_Khmr	Khmer	68	mya_Mymr	Myanmar (Burmese)	63.0	113	56.0
+deepseek-ai/DeepSeek-R1-Distill-Llama-8B	770.3	dzo_Tibt	Dzongkha	128				1	0.0
+deepseek-ai/DeepSeek-R1-0528-Qwen3-8B	784.0	dzo_Tibt	Dzongkha	128				1	0.0
