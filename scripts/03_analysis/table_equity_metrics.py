@@ -116,5 +116,5 @@ equity_df_wide = pd.merge(left = equity_df_wide, right = vocab_size, how = "left
 equity_df_wide = equity_df_wide[["model", "vocab_size", "max_min_ratio_20", "max_min_ratio_203", "gini_203", "grade"]]
 
 equity_df.to_csv("03_output_analysis/equity_flores200.csv", index = False)
-equity_df_wide.to_csv("03_output_analysis/equity_table_flores200.csv", index = False)
+equity_df_wide.to_csv("03_output_analysis/table_equity_flores200.csv", index = False)
 

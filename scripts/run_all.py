@@ -23,7 +23,7 @@ SCRIPTS_DIR = os.path.join(PROJECT_ROOT, "scripts")
 # Folders and scripts in the order they should run
 PIPELINE = {
     "01_process_data": [
-        "process_chosen_models.py",
+        "process_hf_models.py",
         "process_flores200.py",
         "process_linguameta.py",
         "process_commoncrawl.py",
@@ -35,8 +35,11 @@ PIPELINE = {
         "vocab_size.py",
     ],
     "03_analysis": [
-        "token_count_equity_metrics.py",
-        "token_count_grade_A.py",
+        "table_equity_metrics.py",
+        "table_diagnostic.py",
+        "leaderboard_by_language.py",
+        "plot_ratio_flores200.py",
+        "plot_token_counts_flores200.py",
     ],
 }
 

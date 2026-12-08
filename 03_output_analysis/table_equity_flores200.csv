@@ -2,12 +2,12 @@ model,vocab_size,max_min_ratio_20,max_min_ratio_203,gini_203,grade
 facebook/nllb-moe-54b,256204.0,1.5,2.7,0.08,A
 facebook/nllb-200-3.3B,256204.0,1.5,2.7,0.08,A
 google/gemma-4-E2B-it,262144.0,1.6,5.1,0.15,B
-gemini-3.1-pro-preview,200019.0,1.6,5.1,0.15,B
+gemini-3.1-pro-preview,262144.0,1.6,5.1,0.15,B
 google/gemma-4-E4B-it,262144.0,1.6,5.1,0.15,B
 google/gemma-4-31B-it,262144.0,1.6,5.1,0.15,B
-gemini-3.8-flash,200019.0,1.6,5.1,0.15,B
+gemini-3.8-flash,262144.0,1.6,5.1,0.15,B
 google/gemma-3-4b-it,262144.0,1.6,5.1,0.15,B
-gemini-4-carbon,200019.0,1.6,5.6,0.16,B
+gemini-4-carbon,262144.0,1.6,5.6,0.16,B
 mistralai/Mistral-Large-4-1T-A52B,204800.0,1.8,6.9,0.15,C
 claude-opus-4-8,,1.8,9.3,0.2,D
 claude-fable-5-2,,1.8,9.3,0.2,D
@@ -35,7 +35,7 @@ Qwen/Qwen3.8-27B,248044.0,1.9,13.1,0.24,F
 zai-org/GLM-5.3,154820.0,2.0,13.2,0.3,F
 skt/A.X-K2,163840.0,3.4,13.6,0.31,F
 openai/gpt-oss-20b,199998.0,1.8,13.8,0.23,F
-gpt-5,262144.0,1.8,13.8,0.23,F
+gpt-5,200019.0,1.8,13.8,0.23,F
 gpt-6-astra,,1.8,13.8,0.23,F
 CohereLabs/command-a-plus-05-2026-bf16,255000.0,1.9,14.2,0.3,F
 ibm-granite/granite-4.2-30b,100352.0,2.9,14.4,0.33,F
