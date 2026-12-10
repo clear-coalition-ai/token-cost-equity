@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://languagemosaic.org/blog/the-tokenizer-tax">
+    <img alt="Blog Post" src="https://img.shields.io/badge/Blog_Post-blue">
+  </a>
+</p>
+
 # Token Cost Equity
 
 Measuring differences in tokenization efficiency and cost across languages
@@ -64,13 +70,19 @@ The script retrieves FLORES-200 from https://huggingface.co/datasets/facebook/fl
 
 ### Example Usage (CLI):
 Evaluate model on all FLORES-200 languages using `dev` split:\
-`python src/evaluate_equity.py "hf:meta-llama/Llama-4-Scout-17B-16E-Instruct" --split "dev"`
+```
+python src/evaluate_equity.py "hf:meta-llama/Llama-4-Scout-17B-16E-Instruct" --split "dev"
+```
  
 Evaluate model on a subset of FLORES-200 languages:\
-`python src/evaluate_equity.py "hf:Qwen/Qwen3.8-27B" --languages "eng_Latn" "zho_Hans"`
+```
+python src/evaluate_equity.py "hf:Qwen/Qwen3.8-27B" --languages "eng_Latn" "zho_Hans"
+```
 
 Evaluate model and output token counts by language to CSV file:\
-`python src/evaluate_equity.py "openai:gpt-5" --output "my_folder/token_counts_by_language.csv"`
+```
+python src/evaluate_equity.py "openai:gpt-5" --output "my_folder/token_counts_by_language.csv"
+```
 
 ### Advanced Cases
 For models requiring special arguments, call the functions directly in Python instead of using CLI.
