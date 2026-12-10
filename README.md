@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://languagemosaic.org/blog/the-tokenizer-tax">
-    <img alt="Blog" src="https://img.shields.io/badge/Language_Mosaic_Foundation-Blog-blue">
+    <img alt="Blog" src="https://img.shields.io/badge/Blog-Language_Mosaic_Foundation-blue">
   </a>
 </p>
 
@@ -38,7 +38,7 @@ In the `scripts` folder, the scripts in each subfolder `0(N)_*` follow these con
 
 ## Reproducibility
 
-Analytical results published in the [Language Mosaic Foundation blog](https://languagemosaic.org/blog/the-tokenizer-tax) can be reproduced as follows:
+Analytical results in the [Language Mosaic Foundation blog](https://languagemosaic.org/blog/the-tokenizer-tax) can be reproduced as follows:
 1. Create .env file with the following:
  ```
 ANTHROPIC_API_KEY = [your key here] 
@@ -69,17 +69,17 @@ The script retrieves FLORES-200 from https://huggingface.co/datasets/facebook/fl
 | `languages` | FLORES-200 language-script codes or `"all"` | Optional, default is all languages | Subset of FLORES-200 languages to use |
 
 ### Example Usage (CLI):
-Evaluate model on all FLORES-200 languages using `dev` split:\
+Evaluate model on all FLORES-200 languages using `dev` split:
 ```
 python src/evaluate_equity.py "hf:meta-llama/Llama-4-Scout-17B-16E-Instruct" --split "dev"
 ```
  
-Evaluate model on a subset of FLORES-200 languages:\
+Evaluate model on a subset of FLORES-200 languages:
 ```
 python src/evaluate_equity.py "hf:Qwen/Qwen3.8-27B" --languages "eng_Latn" "zho_Hans"
 ```
 
-Evaluate model and output token counts by language to CSV file:\
+Evaluate model and output token counts by language to CSV file:
 ```
 python src/evaluate_equity.py "openai:gpt-5" --output "my_folder/token_counts_by_language.csv"
 ```
