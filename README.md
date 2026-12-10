@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://languagemosaic.org/blog/the-tokenizer-tax">
-    <img alt="Blog Post" src="https://img.shields.io/badge/Blog_Post-blue">
+    <img alt="Blog" src="https://img.shields.io/badge/Language_Mosaic_Foundation-Blog-blue">
   </a>
 </p>
 
@@ -38,7 +38,7 @@ In the `scripts` folder, the scripts in each subfolder `0(N)_*` follow these con
 
 ## Reproducibility
 
-Analytical results can be reproduced as follows:
+Analytical results published in the [Language Mosaic Foundation blog](https://languagemosaic.org/blog/the-tokenizer-tax) can be reproduced as follows:
 1. Create .env file with the following:
  ```
 ANTHROPIC_API_KEY = [your key here] 
