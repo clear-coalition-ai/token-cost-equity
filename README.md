@@ -9,6 +9,8 @@
 
 # Cost Equity: The Tokenizer Tax
 
+This repo provide an equity evaluation framework for token cost across languages. It includes an eval script and code for reproducing published analytical results.
+
 ![Figure - Token Counts](03_output_analysis/figures/fig_token_counts.png)
 
 ![Figure - Tokenizer Degradation Across Languages](03_output_analysis/figures/fig_tokenizer_tax.png)
@@ -54,13 +56,13 @@ Example: Moonshot AI's [Kimi K3](https://huggingface.co/moonshotai/Kimi-K3) requ
 Analytical results in the Language Mosaic Foundation's blog post on [The Tokenizer Tax](https://languagemosaic.org/blog/the-tokenizer-tax) and [State of Multilinguality 2027 Report](https://languagemosaic.org/report) can be reproduced as follows:
 1. Create .env file with the following:
  ```
-ANTHROPIC_API_KEY = [your key here] 
-GEMINI_API_KEY = [your key here]
-HF_TOKEN = [your key here]
-META_API_KEY = [your key here]
-OPENAI_API_KEY = [your key here]
+ANTHROPIC_API_KEY = [your Anthropic key here] 
+GEMINI_API_KEY = [your Google Gemini key here]
+HF_TOKEN = [your Hugging Face key here]
+META_API_KEY = [your Meta key here]
+OPENAI_API_KEY = [your OpenAI key here]
 PROJECT_ROOT = [your filepath here]
-XAI_API_KEY = [your key here]
+XAI_API_KEY = [your xAI key here]
 ```
 2. Download the data files listed in `00_data_raw/README.md`
 3. Place the data files in the appropriate subfolders within `00_data_raw`
@@ -94,7 +96,7 @@ In the `scripts` folder, the scripts in each subfolder `0(N)_*` follow these con
 - Write to data/output folder of the same number: `0(N)_data_*`/`0(N)_output_*`
 
 ## Citation
-If you use this code for your research, please cite the Language Mosaic Foundation's State of Multilinguality Report 2027.
+If you use the content or code in this repo for your research, please cite the Language Mosaic Foundation's State of Multilinguality Report 2027.
 
 Plain text
 ```
