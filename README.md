@@ -9,7 +9,7 @@
 
 # Cost Equity: The Tokenizer Tax
 
-This repo provide an equity evaluation framework for token cost across languages. It includes an eval script and code for reproducing published analytical results.
+This repo provide an equity evaluation framework for measuring differences in the number of tokens needed for equivalent content  across languages. It includes an eval script and code for reproducing published analytical results.
 
 ![Figure - Token Counts](03_output_analysis/figures/fig_token_counts.png)
 
