@@ -1,62 +1,21 @@
 <p align="center">
   <a href="https://languagemosaic.org/blog/the-tokenizer-tax">
-    <img alt="Blog" src="https://img.shields.io/badge/Blog-Language_Mosaic_Foundation-blue">
+    <img alt="Blog" src="https://img.shields.io/badge/Blog-The_Tokenizer_Tax-blue">
+  </a>
+  <a href="https://languagemosaic.org/report">
+    <img alt="Blog" src="https://img.shields.io/badge/Report-State of Multilinguality_2027-orange">
   </a>
 </p>
 
-# Token Cost Equity
+# Cost Equity: The Tokenizer Tax
 
-Measuring differences in tokenization efficiency and cost across languages
+![Figure - Token Counts](03_output_analysis/figures/fig_token_counts.png)
 
-## Repository Structure
+![Figure - Tokenizer Degradation Across Languages](03_output_analysis/figures/fig_tokenizer_tax.png)
 
-```
-├───00_data_raw
-│   ├───commoncrawl
-│   ├───flores200_dataset
-│   ├───iso_639_3
-│   ├───linguameta
-│   └───model_lists
-├───01_data_processed
-├───02_output_model_experiments
-├───03_output_analysis
-├───scripts
-│   ├───01_process_data
-│   ├───02_model_experiments
-│   └───03_analysis
-└───src
-```
+## Evaluate a Tokenizer's Multilinguality
 
-This repo is structured as a sequential pipeline and contains only code files. 
-
-Empty `data_*` and `output_*` folders are included to provide the directory structure used in the scripts.
-
-In the `scripts` folder, the scripts in each subfolder `0(N)_*` follow these conventions: 
-- Read from data/output folder of same or lower number: `0(M)_data_*`/`0(M)_output_*` where `M <= N`
-- Write to data/output folder of the same number: `0(N)_data_*`/`0(N)_output_*`
-
-
-## Reproducibility
-
-Analytical results in the [Language Mosaic Foundation blog](https://languagemosaic.org/blog/the-tokenizer-tax) can be reproduced as follows:
-1. Create .env file with the following:
- ```
-ANTHROPIC_API_KEY = [your key here] 
-GEMINI_API_KEY = [your key here]
-HF_TOKEN = [your key here]
-META_API_KEY = [your key here]
-OPENAI_API_KEY = [your key here]
-PROJECT_ROOT = [your filepath here]
-XAI_API_KEY = [your key here]
-```
-2. Download the data files listed in `00_data_raw/README.md`
-3. Place the data files in the appropriate subfolders within `00_data_raw`
-4. Run `scripts/run_all.py`
-
-
-## Evaluating Additional Models
-
-The `src/evaluate_equity.py` script is provided to evaluate token cost equity for additional models using FLORES-200.
+The `src/evaluate_equity.py` script is provided to evaluate language cost equity for tokenizers using FLORES-200.
 
 The script retrieves FLORES-200 from https://huggingface.co/datasets/facebook/flores, which is a gated repo.
 
@@ -88,3 +47,67 @@ python src/evaluate_equity.py "openai:gpt-5" --output "my_folder/token_counts_by
 For models requiring special arguments, call the functions directly in Python instead of using CLI.
 
 Example: Moonshot AI's [Kimi K3](https://huggingface.co/moonshotai/Kimi-K3) requires `trust_remote_code = True`
+
+
+## Reproducibility
+
+Analytical results in the Language Mosaic Foundation's blog post on [The Tokenizer Tax](https://languagemosaic.org/blog/the-tokenizer-tax) and [State of Multilinguality 2027 Report](https://languagemosaic.org/report) can be reproduced as follows:
+1. Create .env file with the following:
+ ```
+ANTHROPIC_API_KEY = [your key here] 
+GEMINI_API_KEY = [your key here]
+HF_TOKEN = [your key here]
+META_API_KEY = [your key here]
+OPENAI_API_KEY = [your key here]
+PROJECT_ROOT = [your filepath here]
+XAI_API_KEY = [your key here]
+```
+2. Download the data files listed in `00_data_raw/README.md`
+3. Place the data files in the appropriate subfolders within `00_data_raw`
+4. Run `scripts/run_all.py`
+
+## Repository Structure
+
+```
+├───00_data_raw
+│   ├───commoncrawl
+│   ├───flores200_dataset
+│   ├───iso_639_3
+│   ├───linguameta
+│   └───model_lists
+├───01_data_processed
+├───02_output_model_experiments
+├───03_output_analysis
+├───scripts
+│   ├───01_process_data
+│   ├───02_model_experiments
+│   └───03_analysis
+└───src
+```
+
+This repo is structured as a sequential pipeline. 
+
+Empty `data_*` and `output_*` folders are included to provide the directory structure used in the scripts.
+
+In the `scripts` folder, the scripts in each subfolder `0(N)_*` follow these conventions: 
+- Read from data/output folder of same or lower number: `0(M)_data_*`/`0(M)_output_*` where `M <= N`
+- Write to data/output folder of the same number: `0(N)_data_*`/`0(N)_output_*`
+
+## Citation
+If you use this code for your research, please cite the Language Mosaic Foundation's State of Multilinguality Report 2027.
+
+Plain text
+```
+The Language Mosaic Foundation (2027). State of Multilinguality Report 2027. The Language Mosaic Foundation. https://languagemosaic.org
+```
+
+BibTeX
+```
+@techreport{mosaic2027multilinguality,
+  author      = {The Language Mosaic Foundation},
+  title       = {State of Multilinguality Report 2027},
+  institution = {The Language Mosaic Foundation},
+  year        = {2027},
+  url         = {https://languagemosaic.org}
+}
+```

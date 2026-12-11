@@ -1,16 +1,33 @@
-"""Plot selected FLORES-200 token-count distributions from best to worst grade."""
+"""
+Plot FLORES-200 token counts per language for six models, one panel per model.
+
+Each bar is one language, and bars are sorted by token count within each model.
+Panels run from the smallest max/min ratio (best CLEAR grade) to the largest.
+
+In each panel, labels name the languages whose token-count rank differs most from
+their resource rank (cc_spk_rank, where 1 is the highest-resource language):
+    left side:  few tokens despite being low-resource  (cheaper than expected)
+    right side: many tokens despite being high-resource (costlier than expected)
+
+Inputs:  02_output_model_experiments/flores200_token_counts_langinfo.csv  (token counts)
+         03_output_analysis/table_equity_flores200.csv                    (ratio, grade)
+Output:  03_output_analysis/figures/fig_token_counts_flores200  (.pdf .svg .png .csv .tex)
+
+Figure appearance follows this style guide: https://github.com/ms0017/clear_figure_style_guide
+"""
 
 from __future__ import annotations
 
 import argparse
 import os
 from pathlib import Path
+from string import ascii_lowercase
 
-from dotenv import load_dotenv
+import clear_style as cs
 import matplotlib.pyplot as plt
-from matplotlib.patches import Patch
-from matplotlib.ticker import FuncFormatter
 import pandas as pd
+from dotenv import load_dotenv
+from matplotlib.patches import Patch
 
 
 load_dotenv()
@@ -22,467 +39,266 @@ PROJECT_ROOT = Path(PROJECT_ROOT)
 DEFAULT_INPUT = (
     PROJECT_ROOT / "02_output_model_experiments" / "flores200_token_counts_langinfo.csv"
 )
-DEFAULT_RATIO_INPUT = PROJECT_ROOT / "03_output_analysis" / "ratio_flores200.csv"
-DEFAULT_OUTPUT = PROJECT_ROOT / "03_output_analysis" / "token_counts_flores200.png"
+DEFAULT_TABLE_INPUT = PROJECT_ROOT / "03_output_analysis" / "table_equity_flores200.csv"
+DEFAULT_OUTPUT = PROJECT_ROOT / "03_output_analysis" / "figures" / "fig_token_counts"  # no extension
 
-GRADE_EXAMPLE_MODELS = [
-    {
-        "model": "facebook/nllb-200-3.3B",
-        "label": "Meta NLLB",
-    },
-    {
-        "model": "gemini-3.8-flash",
-        "label": "Gemini Flash",
-    },
-    {
-        "model": "claude-fable-5",
-        "label": "Claude Fable",
-    },
-    {
-        "model": "moonshotai/Kimi-K3",
-        "label": "Kimi K3",
-    },
-    {
-        "model": "gpt-5",
-        "label": "GPT-5",
-    },
-    {
-        "model": "tiiuae/Falcon3-7B-Instruct",
-        "label": "Falcon 3",
-    },
-]
 
-SCRIPT_CATEGORY_COLORS = {
-    "Latin": "#10A37F",
-    "Common": "#4D6BFE",
-    "Rare Script": "#F2C94C",
+# =============================================================================
+# TEXT ON THE FIGURE: edit the headline and other wording here.
+# =============================================================================
+HEADLINE = (
+    "Languages with uncommon scripts are consistently tokenized least efficiently"
+)
+SUBTITLE = (
+    "FLORES-200 languages sorted by token count (lowest to highest) within each model"
+)
+PANEL_TITLE = "{model}: grade {grade}, {ratio}× gap"
+X_LABEL = "Languages sorted by token count"
+Y_LABEL = "Tokens (in thousands)"
+
+# =============================================================================
+# COLORS: all from the style guide (hex values shown for reference).
+# =============================================================================
+BLUE = cs.CATEGORICAL[0]      # #257de0
+ORANGE = cs.CATEGORICAL[1]    # #f47230
+LIGHT_GREY = cs.CONTEXT       # #C9CDD3
+MEDIUM_GREY = cs.MUTED        # #6B7280
+DARK_GREY = cs.INK2           # #4B5563
+
+
+# =============================================================================
+# MODELS AND SCRIPT GROUPS
+# =============================================================================
+# Model id in the CSV -> panel name. One panel each; order is set by the data.
+MODEL_NAMES = {
+    "facebook/nllb-200-3.3B": "NLLB-200",
+    "gemini-4-carbon": "Gemini 4 Carbon",
+    "mistralai/Mistral-Large-4-1T-A52B": "Mistral Large 4",
+    "claude-fable-5-2": "Claude Fable 5.2",
+    "gpt-6-astra": "GPT-6 Astra",
+    "tiiuae/Falcon3-7B-Instruct": "Falcon 3",
 }
+RATIO_COLUMN = "max_min_ratio_203"  # column of the equity table used for the gap
 
-SCRIPT_CATEGORY_ANNOTATION_COLORS = {
-    "Latin": "#00785B",
-    "Common": "#2436D9",
-    "Rare Script": "#9A6400",
+# Script group -> (bar color, label color, legend text).
+# Latin labels use a darker grey than the bars so that the text stays readable.
+SCRIPT_GROUPS = {
+    "latin": (LIGHT_GREY, MEDIUM_GREY, "Latin script"),
+    "common": (BLUE, BLUE, "Common scripts (Arabic, Cyrillic, Devanagari)"),
+    "rare": (ORANGE, ORANGE, "Uncommon scripts (fewer than five languages each)"),
 }
+COMMON_SCRIPTS = {"Arab", "Cyrl", "Deva"}
+RARE_SCRIPT_BELOW = 5  # a script is "uncommon" if fewer languages than this use it
 
-RANK_DELTA_LABEL_PLACEMENTS = {
-    ("facebook/nllb-200-3.3B", "Banjar"): {"x": 20, "y": 300, "ha": "left"},
-    ("facebook/nllb-200-3.3B", "Pangasinan"): {"x": 32, "y": 230, "ha": "left"},
-    ("facebook/nllb-200-3.3B", "Asturian"): {"x": 46, "y": 160, "ha": "left"},
-    ("facebook/nllb-200-3.3B", "Thai"): {"x": 157, "y": 300, "ha": "right"},
-    ("facebook/nllb-200-3.3B", "Georgian"): {"x": 171, "y": 230, "ha": "right"},
-    ("facebook/nllb-200-3.3B", "Greek"): {"x": 162, "y": 160, "ha": "right"},
-    ("gemini-3.8-flash", "Asturian"): {"x": 37, "y": 300, "ha": "left"},
-    ("gemini-3.8-flash", "Pangasinan"): {"x": 49, "y": 230, "ha": "left"},
-    ("gemini-3.8-flash", "Najdi Arabic"): {"x": 54, "y": 160, "ha": "left"},
-    ("gemini-3.8-flash", "Greek"): {"x": 150, "y": 300, "ha": "right"},
-    ("gemini-3.8-flash", "Georgian"): {"x": 158, "y": 155, "ha": "right"},
-    ("gemini-3.8-flash", "Armenian"): {"x": 183, "y": 230, "ha": "right"},
-    ("claude-fable-5", "Asturian"): {"x": 27, "y": 300, "ha": "left"},
-    ("claude-fable-5", "Venetian"): {"x": 38, "y": 230, "ha": "left"},
-    ("claude-fable-5", "Friulian"): {"x": 50, "y": 160, "ha": "left"},
-    ("claude-fable-5", "Greek"): {"x": 158, "y": 300, "ha": "right"},
-    ("claude-fable-5", "Thai"): {"x": 163, "y": 230, "ha": "right"},
-    ("claude-fable-5", "Kannada"): {"x": 190, "y": 260, "ha": "right"},
-    ("moonshotai/Kimi-K3", "Pangasinan"): {"x": 18, "y": 300, "ha": "left"},
-    ("moonshotai/Kimi-K3", "Asturian"): {"x": 29, "y": 230, "ha": "left"},
-    ("moonshotai/Kimi-K3", "Kabuverdianu"): {"x": 43, "y": 160, "ha": "left"},
-    ("moonshotai/Kimi-K3", "Greek"): {"x": 164, "y": 300, "ha": "right"},
-    ("moonshotai/Kimi-K3", "Thai"): {"x": 167, "y": 230, "ha": "right"},
-    ("moonshotai/Kimi-K3", "Georgian"): {"x": 174, "y": 160, "ha": "right"},
-    ("gpt-5", "Najdi Arabic"): {"x": 28, "y": 300, "ha": "left"},
-    ("gpt-5", "Asturian"): {"x": 39, "y": 230, "ha": "left"},
-    ("gpt-5", "Pangasinan"): {"x": 52, "y": 160, "ha": "left"},
-    ("gpt-5", "Thai"): {"x": 143, "y": 300, "ha": "right"},
-    ("gpt-5", "Greek"): {"x": 158, "y": 230, "ha": "right"},
-    ("gpt-5", "Myanmar (Burmese)"): {"x": 151, "y": 160, "ha": "right"},
-    ("tiiuae/Falcon3-7B-Instruct", "Asturian"): {"x": 17, "y": 300, "ha": "left"},
-    ("tiiuae/Falcon3-7B-Instruct", "Kabuverdianu"): {"x": 29, "y": 230, "ha": "left"},
-    ("tiiuae/Falcon3-7B-Instruct", "Papiamento"): {"x": 40, "y": 160, "ha": "left"},
-    ("tiiuae/Falcon3-7B-Instruct", "Russian"): {"x": 134, "y": 300, "ha": "right"},
-    ("tiiuae/Falcon3-7B-Instruct", "Greek"): {"x": 184, "y": 340, "ha": "left"},
-    ("tiiuae/Falcon3-7B-Instruct", "Thai"): {"x": 165, "y": 210, "ha": "right"},
-}
-
-GRADE_BADGE_COLORS = {
-    "A": {"face": "#b8d9bb", "text": "#2f6b38"},
-    "B": {"face": "#a7a2ee", "text": "#3f3a9c"},
-    "D": {"face": "#f9e2a4", "text": "#8a5a00"},
-    "F": {"face": "#f5a7aa", "text": "#9b2f35"},
-}
-
-COMMON_SCRIPTS = {
-    "Arab",
-    "Cyrl",
-    "Deva",
+# Used to tell apart two entries with the same language name, e.g. "Banjar (Arabic)".
+SCRIPT_NAMES = {
+    "Latn": "Latin",
+    "Arab": "Arabic",
+    "Deva": "Devanagari",
+    "Tfng": "Tifinagh",
+    "Hans": "Simplified",
+    "Hant": "Traditional",
 }
 
 
-def configure_fonts() -> None:
-    """Use a consistent sans-serif font with broadly available fallbacks."""
-    plt.rcParams.update(
-        {
-            "font.family": "sans-serif",
-            "font.sans-serif": ["Arial", "DejaVu Sans"],
-        }
-    )
+# =============================================================================
+# LABELS AND LAYOUT: adjust these if labels collide.
+# =============================================================================
+LABELS_PER_SIDE = 3
+NEVER_LABEL = {"arb_Latn"}  # Standard Arabic in Latin script (as in the earlier version)
+FIGURE_HEIGHT = 6.0         # inches (the width, 7.2 in, comes from the style guide)
+MIN_Y_MAX = 500             # top of the y-axis, in thousands of tokens
 
 
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(
-        description="Create stacked token-count charts for grade example models."
-    )
+    parser = argparse.ArgumentParser(description="Plot FLORES-200 token counts by model.")
+    parser.add_argument("--input", type=Path, default=DEFAULT_INPUT, help="Token count CSV.")
     parser.add_argument(
-        "--ratio-input",
+        "--table-input",
         type=Path,
-        default=DEFAULT_RATIO_INPUT,
-        help=f"Ratio metric CSV used to calculate CLEAR grades. Default: {DEFAULT_RATIO_INPUT}",
-    )
-    parser.add_argument(
-        "--input",
-        type=Path,
-        default=DEFAULT_INPUT,
-        help=f"Input CSV path. Default: {DEFAULT_INPUT}",
+        default=DEFAULT_TABLE_INPUT,
+        help="Equity table CSV with each model's ratio and grade.",
     )
     parser.add_argument(
         "--output",
         type=Path,
         default=DEFAULT_OUTPUT,
-        help=f"Output image path. Default: {DEFAULT_OUTPUT}",
-    )
-    parser.add_argument(
-        "--width-px",
-        type=int,
-        default=1200,
-        help="Output image width in pixels. Default: 1200",
-    )
-    parser.add_argument(
-        "--height-px",
-        type=int,
-        default=1500,
-        help="Output image height in pixels. Default: 1500",
-    )
-    parser.add_argument(
-        "--dpi",
-        type=int,
-        default=160,
-        help="Output image DPI. Figure inches are derived from pixel size / DPI.",
+        help="Output path without extension.",
     )
     parser.add_argument(
         "--label-rank-deltas",
-        dest="label_rank_deltas",
-        action="store_true",
+        action=argparse.BooleanOptionalAction,
         default=True,
-        help="Label the three largest positive and negative token-rank vs cc_spk_rank gaps in each panel.",
-    )
-    parser.add_argument(
-        "--no-label-rank-deltas",
-        dest="label_rank_deltas",
-        action="store_false",
-        help="Hide token-rank vs cc_spk_rank annotations.",
+        help="Name the languages furthest from their resource rank (default: on).",
     )
     return parser.parse_args()
 
 
-def script_category(row: pd.Series, script_counts: pd.Series) -> str:
-    if row["script"] == "Latn":
-        return "Latin"
-    if row["script"] in COMMON_SCRIPTS:
-        return "Common"
-    if script_counts[row["script"]] < 5:
-        return "Rare Script"
-    raise ValueError(f"Unexpected uncategorized script: {row['script']}")
+def script_group(script: str, languages_per_script: pd.Series) -> str:
+    if script == "Latn":
+        return "latin"
+    if script in COMMON_SCRIPTS:
+        return "common"
+    if languages_per_script[script] < RARE_SCRIPT_BELOW:
+        return "rare"
+    # Stop rather than mis-color a script that fits none of the three groups.
+    raise ValueError(f"Script {script} is neither Latin, common nor rare.")
 
 
-def model_grade(ratio_df: pd.DataFrame, model: str) -> str:
-    model_ratios = ratio_df.loc[ratio_df["model"].eq(model)].sort_values("N")
-    if model_ratios.empty:
-        raise ValueError(f"No ratio metrics found for {model}.")
+def language_labels(rows: pd.DataFrame) -> pd.Series:
+    """Language names, made unique where one name covers two entries."""
+    script = rows["script"].map(SCRIPT_NAMES).fillna(rows["script"])
+    repeated = rows["name"].duplicated(keep=False)
+    labels = rows["name"].where(~repeated, rows["name"] + " (" + script + ")")
 
-    ratio = model_ratios["max_min_ratio"].iloc[-1]
-    if ratio <= 3:
-        return "A"
-    if ratio <= 6:
-        return "B"
-    if ratio <= 9:
-        return "C"
-    if ratio <= 12:
-        return "D"
-    return "F"
+    # Both "Twi" entries are Latin script, so fall back to the language code.
+    still_repeated = labels.duplicated(keep=False)
+    return labels.where(~still_repeated, rows["name"] + " (" + rows["iso_script"] + ")")
 
 
-def model_data(df: pd.DataFrame, model: str) -> pd.DataFrame:
-    chart_data = df.loc[df["model"].eq(model)].copy()
-    if chart_data.empty:
-        raise ValueError(f"No rows found for {model}.")
+def model_rows(counts: pd.DataFrame, model: str) -> pd.DataFrame:
+    """One model's languages, sorted from fewest to most tokens, ready to plot."""
+    rows = counts[counts["model"] == model]
+    if rows.empty:
+        raise ValueError(f"No token counts found for {model}.")
 
-    script_counts = chart_data["script"].value_counts()
-    chart_data["script_category"] = chart_data.apply(
-        script_category,
-        axis=1,
-        script_counts=script_counts,
-    )
-    chart_data = chart_data.sort_values("token_count", ignore_index=True)
-    chart_data["token_count_rank"] = chart_data.index + 1
-    chart_data["rank_delta"] = chart_data["token_count_rank"] - chart_data["cc_spk_rank"]
-    chart_data["abs_rank_delta"] = chart_data["rank_delta"].abs()
-    chart_data["token_count_thousands"] = chart_data["token_count"] / 1000
-    return chart_data
+    rows = rows.sort_values(["token_count", "cc_spk_rank"], ignore_index=True)
+    rows["position"] = rows.index  # x position of the bar, starting at 0
+    rows["rank_delta"] = (rows.index + 1) - rows["cc_spk_rank"]
+    rows["thousands"] = rows["token_count"] / 1000
+    languages_per_script = rows["script"].value_counts()
+    rows["script_group"] = [script_group(s, languages_per_script) for s in rows["script"]]
+    rows["label"] = language_labels(rows)
+    return rows
 
 
-def draw_rank_delta_labels(ax: plt.Axes, chart_data: pd.DataFrame) -> None:
-    label_candidates = chart_data.loc[~chart_data["file"].eq("arb_Latn.dev")]
-    positive = label_candidates.nlargest(3, "rank_delta").sort_values("token_count_rank")
-    negative = label_candidates.nsmallest(3, "rank_delta").sort_values("token_count_rank")
-    annotations = [
-        *(
-            {"row": row, "label_y": label_y, "side": "left", "offset": offset}
-            for offset, (label_y, (_, row)) in enumerate(
-                zip([300, 230, 160], negative.iterrows())
-            )
-        ),
-        *(
-            {"row": row, "label_y": label_y, "side": "right", "offset": offset}
-            for offset, (label_y, (_, row)) in enumerate(
-                zip([305, 225, 145], positive.iterrows())
-            )
-        ),
-    ]
+def languages_to_label(rows: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """The languages furthest below (cheaper) and above (costlier) their resource rank."""
+    candidates = rows[~rows["iso_script"].isin(NEVER_LABEL)]
+    cheaper = candidates.nsmallest(LABELS_PER_SIDE, "rank_delta")
+    costlier = candidates.nlargest(LABELS_PER_SIDE, "rank_delta")
+    return cheaper, costlier
 
-    for annotation in annotations:
-        row = annotation["row"]
-        color = SCRIPT_CATEGORY_ANNOTATION_COLORS[row["script_category"]]
-        x = row["token_count_rank"] - 1
-        y = row["token_count_thousands"]
-        label_y = annotation["label_y"]
-        placement = RANK_DELTA_LABEL_PLACEMENTS.get((row["model"], row["name"]))
-        if placement:
-            x_label = placement["x"]
-            label_y = placement["y"]
-            ha = placement["ha"]
-        elif annotation["side"] == "left":
-            x_label = max(x + 12 + annotation["offset"] * 3, 9)
-            ha = "left"
-        else:
-            x_label = min(x - 18 - annotation["offset"] * 9, len(chart_data) - 10)
-            ha = "right"
-        if ha == "left":
-            x_line_end = x_label - 2
-        else:
-            x_line_end = x_label + 2
-        y_start = y + 8 if label_y >= y else y - 8
-        joint_y = label_y
+
+def draw_labels(ax: plt.Axes, picks: pd.DataFrame, side: str, y_max: float) -> None:
+    """Name some bars, using a leader line that goes up from the bar and then sideways.
+
+    side="cheaper" puts names to the right of their bars, "costlier" to the left.
+    The outermost bar gets the highest name, so leader lines never cross.
+    """
+    direction = 1 if side == "cheaper" else -1
+    picks = picks.sort_values("position", ascending=(side == "cheaper"))  # outermost first
+
+    # Evenly spaced heights, all clear of the labelled bars.
+    lowest = max(0.36 * y_max, picks["thousands"].max() + 0.08 * y_max)
+    step = min(0.22 * y_max, (0.92 * y_max - lowest) / max(len(picks) - 1, 1))
+
+    for i, row in enumerate(picks.itertuples()):
+        height = lowest + step * (len(picks) - 1 - i)
+        color = SCRIPT_GROUPS[row.script_group][1]
+        text_x = row.position + 4 * direction
         ax.plot(
-            [x, x, x_line_end],
-            [y_start, joint_y, joint_y],
+            [row.position, row.position, text_x - direction],
+            [row.thousands, height, height],
             color=color,
-            linewidth=0.9,
-            alpha=0.9,
-            solid_capstyle="round",
+            lw=0.6,
         )
-        ax.scatter(
-            [x],
-            [y],
-            s=11,
-            facecolor="#ffffff",
-            edgecolor=color,
-            linewidth=0.7,
-            zorder=4,
-        )
-        ax.text(
-            x_label,
-            label_y,
-            row["name"],
-            fontsize=7.2,
-            fontweight="bold",
-            color=color,
-            ha=ha,
-            va="center",
-            zorder=5,
-            clip_on=False,
-            bbox={
-                "boxstyle": "square,pad=0.04",
-                "facecolor": "#ffffff",
-                "edgecolor": "none",
-                "alpha": 0.9,
-            },
-        )
+        ax.scatter(row.position, row.thousands, s=7, facecolor="white", edgecolor=color,
+                   lw=0.7, zorder=3)
+        ax.text(text_x, height, row.label, color=color, fontsize=5.8, va="center",
+                ha="left" if direction == 1 else "right")
 
 
 def draw_plot(
-    df: pd.DataFrame,
-    ratio_df: pd.DataFrame,
-    output_path: Path,
-    width_px: int,
-    height_px: int,
-    dpi: int,
+    panels: dict[str, pd.DataFrame],
+    table: pd.DataFrame,
     label_rank_deltas: bool,
-) -> None:
-    model_frames = [
-        {
-            **model_info,
-            "grade_note": model_grade(ratio_df, model_info["model"]),
-            "data": model_data(df, model_info["model"]),
-        }
-        for model_info in GRADE_EXAMPLE_MODELS
-    ]
-    ymax = max(
-        500,
-        max(frame["data"]["token_count_thousands"].max() for frame in model_frames)
-        * 1.08,
-    )
+) -> plt.Figure:
+    """Draw one panel per model, in the order of `panels`."""
+    n_languages = len(next(iter(panels.values())))
+    y_max = max(MIN_Y_MAX, 1.08 * max(rows["thousands"].max() for rows in panels.values()))
 
-    fig_size = (width_px / dpi, height_px / dpi)
-    fig, axs = plt.subplots(
-        len(model_frames),
-        1,
-        figsize=fig_size,
-        dpi=dpi,
-        constrained_layout=False,
-        sharex=True,
-        sharey=True,
-    )
-    fig.subplots_adjust(left=0.13, right=0.985, top=0.86, bottom=0.1, hspace=0.22)
+    fig, axes = plt.subplots(len(panels), 1, figsize=(cs.DOUBLE, FIGURE_HEIGHT),
+                             sharex=True, sharey=True)
+    # Side margins keep the saved width close to that of the other report figures.
+    fig.subplots_adjust(left=0.12, right=0.92, top=0.97, bottom=0.1, hspace=0.45)
 
-    for ax, frame in zip(axs, model_frames):
-        chart_data = frame["data"]
-        x_positions = range(len(chart_data))
-        bar_colors = chart_data["script_category"].map(SCRIPT_CATEGORY_COLORS)
-        ax.bar(
-            x_positions,
-            chart_data["token_count_thousands"],
-            color=bar_colors,
-            width=1.0,
-            edgecolor="none",
-            linewidth=0,
-        )
-        ax.set_xlim(-0.5, len(chart_data) - 0.5)
+    for letter, ax, (model, rows) in zip(ascii_lowercase, axes, panels.items()):
+        bar_colors = [SCRIPT_GROUPS[group][0] for group in rows["script_group"]]
+        ax.bar(rows["position"], rows["thousands"], color=bar_colors, width=1.0, linewidth=0)
+
         if label_rank_deltas:
-            draw_rank_delta_labels(ax, chart_data)
+            cheaper, costlier = languages_to_label(rows)
+            draw_labels(ax, cheaper, "cheaper", y_max)
+            draw_labels(ax, costlier, "costlier", y_max)
 
-        model_label = ax.text(
-            0.01,
-            0.84,
-            frame["label"],
-            transform=ax.transAxes,
-            fontsize=12,
-            fontweight="bold",
-            ha="left",
-            va="center",
+        title = PANEL_TITLE.format(
+            letter=letter,
+            model=MODEL_NAMES[model],
+            grade=table.loc[model, "grade"],
+            ratio=f"{table.loc[model, RATIO_COLUMN]:g}",
         )
-        fig.canvas.draw()
-        label_bbox = model_label.get_window_extent(renderer=fig.canvas.get_renderer())
-        label_right_axes_x = ax.transAxes.inverted().transform(
-            (label_bbox.x1, label_bbox.y0)
-        )[0]
-        grade_style = GRADE_BADGE_COLORS[frame["grade_note"]]
-        ax.text(
-            label_right_axes_x + 0.04,
-            0.86,
-            frame["grade_note"],
-            transform=ax.transAxes,
-            fontsize=10,
-            fontweight="bold",
-            color=grade_style["text"],
-            ha="center",
-            va="center",
-            bbox={
-                "boxstyle": "circle,pad=0.36",
-                "facecolor": grade_style["face"],
-                "edgecolor": grade_style["text"],
-                "linewidth": 1.1,
-                "alpha": 0.95,
-            },
-        )
-        ax.set_ylim(0, ymax)
+        ax.set_title(title, pad=3)
+        ax.set_xlim(-0.5, n_languages - 0.5)
+        ax.set_ylim(0, y_max)
         ax.set_xticks([])
-        ax.set_yticks([100, 200, 300, 400, 500])
-        ax.yaxis.set_major_formatter(
-            FuncFormatter(lambda tick, _: f"{int(tick):,}k")
-        )
-        ax.tick_params(axis="both", length=0, labelsize=8)
-        ax.grid(axis="y", color="#dedede", linewidth=0.8, alpha=0.75)
-        ax.set_axisbelow(True)
-        ax.spines["top"].set_visible(False)
-        ax.spines["right"].set_visible(False)
+        ax.set_yticks([0, 200, 400])
+        ax.grid(axis="x", visible=False)  # gridlines along the value axis only
 
-    fig.suptitle(
-        "Token Count Distribution by CLEAR Grade",
-        fontsize=14,
-        fontweight="bold",
-        x=0.065,
-        y=0.965,
-        ha="left",
-    )
-    fig.text(
-        0.065,
-        0.937,
-        "FLORES-200 languages sorted lowest to highest token count within each model",
-        fontsize=9,
-        color="#666666",
-        ha="left",
-    )
-    fig.supxlabel("Languages Sorted by Token Count", fontsize=12, y=0.065)
-    fig.supylabel(
-        "Tokens Needed to Represent Flores 200 Sentences\nin Language",
-        fontsize=11,
-        x=0.035,
-        y=0.5,
-        ha="center",
-        va="center",
-        multialignment="center",
-    )
+    # Shared axis labels, and the legend under the bottom panel.
+    axes[-1].set_xlabel(X_LABEL.format(n_languages=n_languages))
+    fig.supylabel(Y_LABEL, x=0.06, fontsize=7, color=DARK_GREY)
+    legend_boxes = [Patch(color=bar_color) for bar_color, _, _ in SCRIPT_GROUPS.values()]
+    legend_text = [text for _, _, text in SCRIPT_GROUPS.values()]
+    axes[-1].legend(legend_boxes, legend_text, loc="upper center",
+                    bbox_to_anchor=(0.5, -0.32), ncol=3, handlelength=1.2)
 
-    legend_handles = [
-        Patch(facecolor=color, edgecolor="none", label=label)
-        for label, color in SCRIPT_CATEGORY_COLORS.items()
-    ]
-    fig.legend(
-        handles=legend_handles,
-        loc="upper left",
-        bbox_to_anchor=(0.065, 0.915),
-        ncol=4,
-        frameon=False,
-        fontsize=8,
-        handlelength=1.0,
-        handletextpad=0.4,
-        columnspacing=1.2,
+    # Headline and subtitle. The style guide requires this to come last.
+    ratios = table.loc[list(panels), RATIO_COLUMN]
+    number_words = {4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight"}
+    headline = HEADLINE.format(
+        low=f"{ratios.min():g}",
+        high=f"{ratios.max():g}",
+        n_models=number_words.get(len(panels), len(panels)),
     )
+    cs.frame(fig, headline, SUBTITLE.format(n_languages=n_languages))
+    return fig
 
-    fig.text(
-        0.04,
-        0.035,
-        "Common scripts: Arab, Cyrl, Deva.",
-        fontsize=8,
-        color="#555555",
-    )
-    fig.text(
-        0.04,
-        0.02,
-        "Rare scripts appear in fewer than five languages in this FLORES-200 data file.",
-        fontsize=8,
-        color="#555555",
-    )
 
-    output_path.parent.mkdir(parents=True, exist_ok=True)
-    fig.savefig(output_path, dpi=dpi)
-    plt.close(fig)
+def plotted_numbers(panels: dict[str, pd.DataFrame], label_rank_deltas: bool) -> pd.DataFrame:
+    """The numbers behind the figure, saved next to it as a CSV."""
+    frames = []
+    for rows in panels.values():
+        labelled = []
+        if label_rank_deltas:
+            labelled = pd.concat(languages_to_label(rows))["iso_script"]
+        frames.append(rows.assign(labelled=rows["iso_script"].isin(labelled)))
+
+    columns = ["model", "iso_script", "name", "script", "script_group",
+               "token_count", "cc_spk_rank", "rank_delta", "labelled"]
+    return pd.concat(frames, ignore_index=True)[columns]
 
 
 def main() -> None:
-    configure_fonts()
     args = parse_args()
-    df = pd.read_csv(args.input)
-    ratio_df = pd.read_csv(args.ratio_input)
-    draw_plot(
-        df,
-        ratio_df,
-        args.output,
-        args.width_px,
-        args.height_px,
-        args.dpi,
-        args.label_rank_deltas,
-    )
-    print(f"Wrote {args.output}")
+    cs.apply()  # style-guide fonts, sizes and axes; must run before any plotting
+
+    counts = pd.read_csv(args.input)
+    table = pd.read_csv(args.table_input).set_index("model")
+    missing = [model for model in MODEL_NAMES if model not in table.index]
+    if missing:
+        raise ValueError(f"Model(s) not found in {args.table_input.name}: {', '.join(missing)}")
+
+    # Panel order: smallest gap (best grade) first.
+    models = sorted(MODEL_NAMES, key=lambda model: table.loc[model, RATIO_COLUMN])
+    panels = {model: model_rows(counts, model) for model in models}
+
+    fig = draw_plot(panels, table, args.label_rank_deltas)
+
+    # cs.save writes .pdf, .svg, .png and a .csv of the plotted numbers.
+    written = cs.save(fig, args.output, data=plotted_numbers(panels, args.label_rank_deltas))
+    for path in written:
+        print(f"Wrote {path}")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,1219 @@
+model,iso_script,name,script,script_group,token_count,cc_spk_rank,rank_delta,labelled
+facebook/nllb-200-3.3B,ind_Latn,Indonesian,Latn,latin,27068,15,-14,False
+facebook/nllb-200-3.3B,zsm_Latn,Standard Malay,Latn,latin,28047,42,-40,False
+facebook/nllb-200-3.3B,eng_Latn,English,Latn,latin,28909,1,2,False
+facebook/nllb-200-3.3B,jpn_Jpan,Japanese,Jpan,rare,29300,4,0,False
+facebook/nllb-200-3.3B,jav_Latn,Javanese,Latn,latin,29850,90,-85,False
+facebook/nllb-200-3.3B,kor_Hang,Korean,Hang,rare,29960,17,-11,False
+facebook/nllb-200-3.3B,sun_Latn,Sundanese,Latn,latin,30385,107,-100,False
+facebook/nllb-200-3.3B,yue_Hant,Yue Chinese,Hant,rare,30527,133,-125,False
+facebook/nllb-200-3.3B,bjn_Latn,Banjar,Latn,latin,31380,168,-159,True
+facebook/nllb-200-3.3B,ban_Latn,Balinese,Latn,latin,31520,165,-155,False
+facebook/nllb-200-3.3B,zho_Hant,Chinese,Hant,rare,31534,8,3,False
+facebook/nllb-200-3.3B,nob_Latn,Norwegian Bokmål,Latn,latin,31969,30,-18,False
+facebook/nllb-200-3.3B,prs_Arab,Dari,Arab,common,32093,150,-137,False
+facebook/nllb-200-3.3B,dan_Latn,Danish,Latn,latin,32158,23,-9,False
+facebook/nllb-200-3.3B,hat_Latn,Haitian Creole,Latn,latin,32198,96,-81,False
+facebook/nllb-200-3.3B,lin_Latn,Lingala,Latn,latin,32448,119,-103,False
+facebook/nllb-200-3.3B,pag_Latn,Pangasinan,Latn,latin,32609,183,-166,True
+facebook/nllb-200-3.3B,zho_Hans,Chinese,Hans,rare,32683,7,11,False
+facebook/nllb-200-3.3B,swh_Latn,Swahili,Latn,latin,32754,69,-50,False
+facebook/nllb-200-3.3B,swe_Latn,Swedish,Latn,latin,32759,19,1,False
+facebook/nllb-200-3.3B,tur_Latn,Turkish,Latn,latin,32821,13,8,False
+facebook/nllb-200-3.3B,pes_Arab,Iranian Persian,Arab,common,33017,25,-3,False
+facebook/nllb-200-3.3B,min_Latn,Minangkabau,Latn,latin,33065,157,-134,False
+facebook/nllb-200-3.3B,nya_Latn,Chichewa,Latn,latin,33390,114,-90,False
+facebook/nllb-200-3.3B,glg_Latn,Galician,Latn,latin,33444,54,-29,False
+facebook/nllb-200-3.3B,est_Latn,Estonian,Latn,latin,33573,39,-13,False
+facebook/nllb-200-3.3B,nno_Latn,Norwegian Nynorsk,Latn,latin,33628,64,-37,False
+facebook/nllb-200-3.3B,ast_Latn,Asturian,Latn,latin,33790,193,-165,True
+facebook/nllb-200-3.3B,hrv_Latn,Croatian,Latn,latin,33919,35,-6,False
+facebook/nllb-200-3.3B,por_Latn,Portuguese,Latn,latin,33994,9,21,False
+facebook/nllb-200-3.3B,slv_Latn,Slovenian,Latn,latin,34105,38,-7,False
+facebook/nllb-200-3.3B,vie_Latn,Vietnamese,Latn,latin,34143,16,16,False
+facebook/nllb-200-3.3B,kaz_Cyrl,Kazakh,Cyrl,common,34206,49,-16,False
+facebook/nllb-200-3.3B,npi_Deva,Nepali,Deva,common,34263,43,-9,False
+facebook/nllb-200-3.3B,hau_Latn,Hausa,Latn,latin,34287,93,-58,False
+facebook/nllb-200-3.3B,nld_Latn,Dutch,Latn,latin,34403,12,24,False
+facebook/nllb-200-3.3B,bos_Latn,Bosnian,Latn,latin,34477,44,-7,False
+facebook/nllb-200-3.3B,lit_Latn,Lithuanian,Latn,latin,34611,37,1,False
+facebook/nllb-200-3.3B,lvs_Latn,Standard Latvian,Latn,latin,34979,41,-2,False
+facebook/nllb-200-3.3B,lua_Latn,Luba-Lulua,Latn,latin,35068,149,-109,False
+facebook/nllb-200-3.3B,tat_Cyrl,Tatar,Cyrl,common,35131,74,-33,False
+facebook/nllb-200-3.3B,kon_Latn,Kongo,Latn,latin,35165,159,-117,False
+facebook/nllb-200-3.3B,slk_Latn,Slovak,Latn,latin,35180,27,16,False
+facebook/nllb-200-3.3B,fin_Latn,Finnish,Latn,latin,35197,28,16,False
+facebook/nllb-200-3.3B,xho_Latn,Xhosa,Latn,latin,35208,110,-65,False
+facebook/nllb-200-3.3B,afr_Latn,Afrikaans,Latn,latin,35500,72,-26,False
+facebook/nllb-200-3.3B,hin_Deva,Hindi,Deva,common,35547,34,13,False
+facebook/nllb-200-3.3B,awa_Deva,Awadhi,Deva,common,35563,138,-90,False
+facebook/nllb-200-3.3B,bak_Cyrl,Bashkir,Cyrl,common,35574,88,-39,False
+facebook/nllb-200-3.3B,sna_Latn,Shona,Latn,latin,35577,109,-59,False
+facebook/nllb-200-3.3B,mag_Deva,Magahi,Deva,common,35704,141,-90,False
+facebook/nllb-200-3.3B,zul_Latn,Zulu,Latn,latin,35768,105,-53,False
+facebook/nllb-200-3.3B,mkd_Cyrl,Macedonian,Cyrl,common,35780,52,1,False
+facebook/nllb-200-3.3B,spa_Latn,Spanish,Latn,latin,35876,6,48,False
+facebook/nllb-200-3.3B,epo_Latn,Esperanto,Latn,latin,35908,76,-21,False
+facebook/nllb-200-3.3B,heb_Hebr,Hebrew,Hebr,rare,35920,32,24,False
+facebook/nllb-200-3.3B,ace_Latn,Achinese,Latn,latin,35948,170,-113,False
+facebook/nllb-200-3.3B,mai_Deva,Maithili,Deva,common,35986,139,-81,False
+facebook/nllb-200-3.3B,kir_Cyrl,Kyrgyz,Cyrl,common,36015,66,-7,False
+facebook/nllb-200-3.3B,fuv_Latn,Nigerian Fulfulde,Latn,latin,36103,143,-83,False
+facebook/nllb-200-3.3B,srp_Cyrl,Serbian,Cyrl,common,36107,33,28,False
+facebook/nllb-200-3.3B,cat_Latn,Catalan,Latn,latin,36118,36,26,False
+facebook/nllb-200-3.3B,luo_Latn,Luo,Latn,latin,36148,162,-99,False
+facebook/nllb-200-3.3B,ita_Latn,Italian,Latn,latin,36211,10,54,False
+facebook/nllb-200-3.3B,twi_Latn,Twi,Latn,latin,36256,154,-89,False
+facebook/nllb-200-3.3B,crh_Latn,Crimean Tatar,Latn,latin,36304,194,-128,False
+facebook/nllb-200-3.3B,lug_Latn,Luganda,Latn,latin,36475,120,-53,False
+facebook/nllb-200-3.3B,dik_Latn,Southwestern Dinka,Latn,latin,36511,201,-133,False
+facebook/nllb-200-3.3B,ces_Latn,Czech,Latn,latin,36533,14,55,False
+facebook/nllb-200-3.3B,mar_Deva,Marathi,Deva,common,36603,56,14,False
+facebook/nllb-200-3.3B,hun_Latn,Hungarian,Latn,latin,36848,24,47,False
+facebook/nllb-200-3.3B,eus_Latn,Basque,Latn,latin,36872,50,22,False
+facebook/nllb-200-3.3B,kam_Latn,Kamba,Latn,latin,36945,167,-94,False
+facebook/nllb-200-3.3B,hne_Deva,Chhattisgarhi,Deva,common,36948,142,-68,False
+facebook/nllb-200-3.3B,bam_Latn,Bambara,Latn,latin,36948,153,-78,False
+facebook/nllb-200-3.3B,pap_Latn,Papiamento,Latn,latin,36959,195,-119,False
+facebook/nllb-200-3.3B,ewe_Latn,Ewe,Latn,latin,37078,178,-101,False
+facebook/nllb-200-3.3B,bho_Deva,Bhojpuri,Deva,common,37083,136,-58,False
+facebook/nllb-200-3.3B,kea_Latn,Kabuverdianu,Latn,latin,37118,197,-118,False
+facebook/nllb-200-3.3B,ceb_Latn,Cebuano,Latn,latin,37140,97,-17,False
+facebook/nllb-200-3.3B,ssw_Latn,Swati,Latn,latin,37169,130,-49,False
+facebook/nllb-200-3.3B,ben_Beng,Bengali,Beng,rare,37187,40,42,False
+facebook/nllb-200-3.3B,umb_Latn,Umbundu,Latn,latin,37213,151,-68,False
+facebook/nllb-200-3.3B,quy_Latn,Ayacucho Quechua,Latn,latin,37234,111,-27,False
+facebook/nllb-200-3.3B,ukr_Cyrl,Ukrainian,Cyrl,common,37277,18,67,False
+facebook/nllb-200-3.3B,vec_Latn,Venetian,Latn,latin,37291,191,-105,False
+facebook/nllb-200-3.3B,isl_Latn,Icelandic,Latn,latin,37353,51,36,False
+facebook/nllb-200-3.3B,ckb_Arab,Sorani Kurdish,Arab,common,37416,146,-58,False
+facebook/nllb-200-3.3B,lus_Latn,Mizo,Latn,latin,37437,192,-103,False
+facebook/nllb-200-3.3B,deu_Latn,German,Latn,latin,37465,3,87,False
+facebook/nllb-200-3.3B,tso_Latn,Tsonga,Latn,latin,37650,129,-38,False
+facebook/nllb-200-3.3B,kin_Latn,Kinyarwanda,Latn,latin,37711,95,-3,False
+facebook/nllb-200-3.3B,bul_Cyrl,Bulgarian,Cyrl,common,37875,31,62,False
+facebook/nllb-200-3.3B,wol_Latn,Wolof,Latn,latin,37878,121,-27,False
+facebook/nllb-200-3.3B,fao_Latn,Faroese,Latn,latin,37905,80,15,False
+facebook/nllb-200-3.3B,urd_Arab,Urdu,Arab,common,38032,53,43,False
+facebook/nllb-200-3.3B,bug_Latn,Buginese,Latn,latin,38171,166,-69,False
+facebook/nllb-200-3.3B,fij_Latn,Fijian,Latn,latin,38174,125,-27,False
+facebook/nllb-200-3.3B,ibo_Latn,Igbo,Latn,latin,38180,106,-7,False
+facebook/nllb-200-3.3B,uzn_Latn,Northern Uzbek,Latn,latin,38199,57,43,False
+facebook/nllb-200-3.3B,ayr_Latn,Central Aymara,Latn,latin,38382,127,-26,False
+facebook/nllb-200-3.3B,run_Latn,Rundi,Latn,latin,38442,124,-22,False
+facebook/nllb-200-3.3B,azj_Latn,North Azerbaijani,Latn,latin,38537,147,-44,False
+facebook/nllb-200-3.3B,ilo_Latn,Ilocano,Latn,latin,38639,148,-44,False
+facebook/nllb-200-3.3B,snd_Arab,Sindhi,Arab,common,38652,98,7,False
+facebook/nllb-200-3.3B,tgl_Latn,Tagalog,Latn,latin,38710,67,39,False
+facebook/nllb-200-3.3B,apc_Arab,North Levantine Arabic,Arab,common,38741,135,-28,False
+facebook/nllb-200-3.3B,amh_Ethi,Amharic,Ethi,rare,38760,85,23,False
+facebook/nllb-200-3.3B,tel_Telu,Telugu,Telu,rare,38969,59,50,False
+facebook/nllb-200-3.3B,grn_Latn,Guarani,Latn,latin,38995,113,-3,False
+facebook/nllb-200-3.3B,als_Latn,Tosk Albanian,Latn,latin,39002,46,65,False
+facebook/nllb-200-3.3B,fra_Latn,French,Latn,latin,39008,5,107,False
+facebook/nllb-200-3.3B,kmb_Latn,Kimbundu,Latn,latin,39133,156,-43,False
+facebook/nllb-200-3.3B,nso_Latn,Sepedi,Latn,latin,39226,126,-12,False
+facebook/nllb-200-3.3B,tuk_Latn,Turkmen,Latn,latin,39250,89,26,False
+facebook/nllb-200-3.3B,guj_Gujr,Gujarati,Gujr,rare,39258,65,51,False
+facebook/nllb-200-3.3B,ron_Latn,Romanian,Latn,latin,39279,22,95,False
+facebook/nllb-200-3.3B,rus_Cyrl,Russian,Cyrl,common,39308,2,116,False
+facebook/nllb-200-3.3B,war_Latn,Waray,Latn,latin,39316,100,19,False
+facebook/nllb-200-3.3B,khk_Cyrl,Halh Mongolian,Cyrl,common,39386,61,59,False
+facebook/nllb-200-3.3B,cjk_Latn,Chokwe,Latn,latin,39418,187,-66,False
+facebook/nllb-200-3.3B,arz_Arab,Egyptian Arabic,Arab,common,39431,134,-12,False
+facebook/nllb-200-3.3B,pol_Latn,Polish,Latn,latin,39649,11,112,False
+facebook/nllb-200-3.3B,cym_Latn,Welsh,Latn,latin,39685,70,54,False
+facebook/nllb-200-3.3B,acm_Arab,Mesopotamian Arabic,Arab,common,39733,140,-15,False
+facebook/nllb-200-3.3B,mos_Latn,Mossi,Latn,latin,39788,155,-29,False
+facebook/nllb-200-3.3B,azb_Arab,South Azerbaijani,Arab,common,39801,45,82,False
+facebook/nllb-200-3.3B,kan_Knda,Kannada,Knda,rare,39809,60,68,False
+facebook/nllb-200-3.3B,som_Latn,Somali,Latn,latin,39819,81,48,False
+facebook/nllb-200-3.3B,fur_Latn,Friulian,Latn,latin,39835,203,-73,False
+facebook/nllb-200-3.3B,mri_Latn,Maori,Latn,latin,39961,101,30,False
+facebook/nllb-200-3.3B,ory_Orya,Odia,Orya,rare,40049,75,57,False
+facebook/nllb-200-3.3B,acq_Arab,Ta'Izzi-Adeni Arabic,Arab,common,40079,145,-12,False
+facebook/nllb-200-3.3B,tpi_Latn,Tok Pisin,Latn,latin,40098,163,-29,False
+facebook/nllb-200-3.3B,sag_Latn,Sango,Latn,latin,40109,118,17,False
+facebook/nllb-200-3.3B,aeb_Arab,Tunisian Arabic,Arab,common,40252,144,-8,False
+facebook/nllb-200-3.3B,plt_Latn,Plateau Malagasy,Latn,latin,40301,83,54,False
+facebook/nllb-200-3.3B,ary_Arab,Moroccan Arabic,Arab,common,40380,137,1,False
+facebook/nllb-200-3.3B,arb_Arab,Standard Arabic,Arab,common,40414,20,119,False
+facebook/nllb-200-3.3B,oci_Latn,Occitan,Latn,latin,40430,87,53,False
+facebook/nllb-200-3.3B,asm_Beng,Assamese,Beng,rare,40435,92,49,False
+facebook/nllb-200-3.3B,aka_Latn,Twi,Latn,latin,40439,122,20,False
+facebook/nllb-200-3.3B,sot_Latn,Sesotho,Latn,latin,40473,115,28,False
+facebook/nllb-200-3.3B,ars_Arab,Najdi Arabic,Arab,common,40594,185,-41,False
+facebook/nllb-200-3.3B,san_Deva,Sanskrit,Deva,common,40599,94,51,False
+facebook/nllb-200-3.3B,bem_Latn,Bemba,Latn,latin,40636,161,-15,False
+facebook/nllb-200-3.3B,uig_Arab,Uyghur,Arab,common,40654,103,44,False
+facebook/nllb-200-3.3B,tam_Taml,Tamil,Taml,rare,41007,47,101,False
+facebook/nllb-200-3.3B,gle_Latn,Irish,Latn,latin,41045,77,72,False
+facebook/nllb-200-3.3B,tum_Latn,Tumbuka,Latn,latin,41335,181,-31,False
+facebook/nllb-200-3.3B,gaz_Latn,West Central Oromo,Latn,latin,41351,116,35,False
+facebook/nllb-200-3.3B,lim_Latn,Limburgan,Latn,latin,41368,189,-37,False
+facebook/nllb-200-3.3B,ltg_Latn,Latgalian,Latn,latin,41381,202,-49,False
+facebook/nllb-200-3.3B,bod_Tibt,Tibetan,Tibt,rare,41688,108,46,False
+facebook/nllb-200-3.3B,dyu_Latn,Dyula,Latn,latin,41730,180,-25,False
+facebook/nllb-200-3.3B,scn_Latn,Sicilian,Latn,latin,41775,164,-8,False
+facebook/nllb-200-3.3B,ltz_Latn,Luxembourgish,Latn,latin,41805,86,71,False
+facebook/nllb-200-3.3B,mlt_Latn,Maltese,Latn,latin,41842,91,67,False
+facebook/nllb-200-3.3B,srd_Latn,Sardinian,Latn,latin,41876,184,-25,False
+facebook/nllb-200-3.3B,kmr_Latn,Northern Kurdish,Latn,latin,41971,78,82,False
+facebook/nllb-200-3.3B,tir_Ethi,Tigrinya,Ethi,rare,42025,117,44,False
+facebook/nllb-200-3.3B,kac_Latn,Kachin,Latn,latin,42061,188,-26,False
+facebook/nllb-200-3.3B,tsn_Latn,Tswana,Latn,latin,42360,123,40,False
+facebook/nllb-200-3.3B,lao_Laoo,Lao,Laoo,rare,42671,82,82,False
+facebook/nllb-200-3.3B,pbt_Arab,Southern Pashto,Arab,common,42859,84,81,False
+facebook/nllb-200-3.3B,mal_Mlym,Malayalam,Mlym,rare,43119,58,108,False
+facebook/nllb-200-3.3B,pan_Guru,Punjabi,Guru,rare,43321,73,94,False
+facebook/nllb-200-3.3B,dzo_Tibt,Dzongkha,Tibt,rare,43395,128,40,False
+facebook/nllb-200-3.3B,hye_Armn,Armenian,Armn,rare,43785,55,114,False
+facebook/nllb-200-3.3B,tha_Thai,Thai,Thai,rare,43916,29,141,True
+facebook/nllb-200-3.3B,szl_Latn,Silesian,Latn,latin,43973,200,-29,False
+facebook/nllb-200-3.3B,kik_Latn,Kikuyu,Latn,latin,44025,152,20,False
+facebook/nllb-200-3.3B,taq_Latn,Tamasheq,Latn,latin,44149,198,-25,False
+facebook/nllb-200-3.3B,yor_Latn,Yoruba,Latn,latin,44366,104,70,False
+facebook/nllb-200-3.3B,knc_Latn,Central Kanuri,Latn,latin,44611,176,-1,False
+facebook/nllb-200-3.3B,kab_Latn,Kabyle,Latn,latin,45277,175,1,False
+facebook/nllb-200-3.3B,gla_Latn,Scots Gaelic,Latn,latin,45290,99,78,False
+facebook/nllb-200-3.3B,kbp_Latn,Kabiyè,Latn,latin,45374,186,-8,False
+facebook/nllb-200-3.3B,tgk_Cyrl,Tajik,Cyrl,common,45553,79,100,False
+facebook/nllb-200-3.3B,fon_Latn,Fon,Latn,latin,45981,179,1,False
+facebook/nllb-200-3.3B,mya_Mymr,Myanmar (Burmese),Mymr,rare,46071,63,118,False
+facebook/nllb-200-3.3B,lij_Latn,Ligurian,Latn,latin,46270,196,-14,False
+facebook/nllb-200-3.3B,smo_Latn,Samoan,Latn,latin,46349,112,71,False
+facebook/nllb-200-3.3B,lmo_Latn,Lombard,Latn,latin,46524,172,12,False
+facebook/nllb-200-3.3B,kat_Geor,Georgian,Geor,rare,46674,48,137,True
+facebook/nllb-200-3.3B,ell_Grek,Greek,Grek,rare,47769,26,160,True
+facebook/nllb-200-3.3B,kas_Deva,Kashmiri,Deva,common,48996,132,55,False
+facebook/nllb-200-3.3B,ydd_Hebr,Eastern Yiddish,Hebr,rare,49009,102,86,False
+facebook/nllb-200-3.3B,sin_Sinh,Sinhala,Sinh,rare,49265,71,118,False
+facebook/nllb-200-3.3B,mni_Beng,Meiteilon (Manipuri),Beng,rare,50147,182,8,False
+facebook/nllb-200-3.3B,bel_Cyrl,Belarusian,Cyrl,common,50409,62,129,False
+facebook/nllb-200-3.3B,kas_Arab,Kashmiri,Arab,common,52475,131,61,False
+facebook/nllb-200-3.3B,khm_Khmr,Khmer,Khmr,rare,52614,68,125,False
+facebook/nllb-200-3.3B,arb_Latn,Standard Arabic,Latn,latin,53834,21,173,False
+facebook/nllb-200-3.3B,bjn_Arab,Banjar,Arab,common,54607,169,26,False
+facebook/nllb-200-3.3B,ace_Arab,Achinese,Arab,common,54644,171,25,False
+facebook/nllb-200-3.3B,nus_Latn,Nuer,Latn,latin,54791,190,7,False
+facebook/nllb-200-3.3B,shn_Mymr,Shan,Mymr,rare,56114,173,25,False
+facebook/nllb-200-3.3B,min_Arab,Minangkabau,Arab,common,56617,158,41,False
+facebook/nllb-200-3.3B,tzm_Tfng,Central Atlas Tamazight,Tfng,rare,59541,174,26,False
+facebook/nllb-200-3.3B,taq_Tfng,Tamasheq,Tfng,rare,71035,199,2,False
+facebook/nllb-200-3.3B,sat_Olck,Santali,Olck,rare,72492,160,42,False
+facebook/nllb-200-3.3B,knc_Arab,Central Kanuri,Arab,common,73593,177,26,False
+gemini-4-carbon,eng_Latn,English,Latn,latin,26868,1,0,False
+gemini-4-carbon,yue_Hant,Yue Chinese,Hant,rare,27918,133,-131,False
+gemini-4-carbon,zho_Hans,Chinese,Hans,rare,28210,7,-4,False
+gemini-4-carbon,zho_Hant,Chinese,Hant,rare,28964,8,-4,False
+gemini-4-carbon,ind_Latn,Indonesian,Latn,latin,29810,15,-10,False
+gemini-4-carbon,jpn_Jpan,Japanese,Jpan,rare,30100,4,2,False
+gemini-4-carbon,zsm_Latn,Standard Malay,Latn,latin,31961,42,-35,False
+gemini-4-carbon,por_Latn,Portuguese,Latn,latin,32985,9,-1,False
+gemini-4-carbon,kor_Hang,Korean,Hang,rare,33592,17,-8,False
+gemini-4-carbon,spa_Latn,Spanish,Latn,latin,34272,6,4,False
+gemini-4-carbon,deu_Latn,German,Latn,latin,34708,3,8,False
+gemini-4-carbon,glg_Latn,Galician,Latn,latin,35314,54,-42,False
+gemini-4-carbon,tur_Latn,Turkish,Latn,latin,35339,13,0,False
+gemini-4-carbon,ita_Latn,Italian,Latn,latin,35835,10,4,False
+gemini-4-carbon,vie_Latn,Vietnamese,Latn,latin,35849,16,-1,False
+gemini-4-carbon,swe_Latn,Swedish,Latn,latin,35873,19,-3,False
+gemini-4-carbon,nld_Latn,Dutch,Latn,latin,35943,12,5,False
+gemini-4-carbon,rus_Cyrl,Russian,Cyrl,common,36391,2,16,False
+gemini-4-carbon,nob_Latn,Norwegian Bokmål,Latn,latin,36838,30,-11,False
+gemini-4-carbon,bjn_Latn,Banjar,Latn,latin,37197,168,-148,False
+gemini-4-carbon,fra_Latn,French,Latn,latin,37341,5,16,False
+gemini-4-carbon,prs_Arab,Dari,Arab,common,37575,150,-128,False
+gemini-4-carbon,apc_Arab,North Levantine Arabic,Arab,common,37581,135,-112,False
+gemini-4-carbon,ast_Latn,Asturian,Latn,latin,37598,193,-169,True
+gemini-4-carbon,dan_Latn,Danish,Latn,latin,37869,23,2,False
+gemini-4-carbon,pol_Latn,Polish,Latn,latin,37999,11,15,False
+gemini-4-carbon,pes_Arab,Iranian Persian,Arab,common,38323,25,2,False
+gemini-4-carbon,arz_Arab,Egyptian Arabic,Arab,common,38410,134,-106,False
+gemini-4-carbon,nno_Latn,Norwegian Nynorsk,Latn,latin,38465,64,-35,False
+gemini-4-carbon,arb_Arab,Standard Arabic,Arab,common,38487,20,10,False
+gemini-4-carbon,bos_Latn,Bosnian,Latn,latin,38488,44,-13,False
+gemini-4-carbon,ars_Arab,Najdi Arabic,Arab,common,38597,185,-153,True
+gemini-4-carbon,acq_Arab,Ta'Izzi-Adeni Arabic,Arab,common,38607,145,-112,False
+gemini-4-carbon,acm_Arab,Mesopotamian Arabic,Arab,common,38616,140,-106,False
+gemini-4-carbon,hrv_Latn,Croatian,Latn,latin,38733,35,0,False
+gemini-4-carbon,hin_Deva,Hindi,Deva,common,38797,34,2,False
+gemini-4-carbon,pag_Latn,Pangasinan,Latn,latin,39160,183,-146,False
+gemini-4-carbon,aeb_Arab,Tunisian Arabic,Arab,common,39401,144,-106,False
+gemini-4-carbon,jav_Latn,Javanese,Latn,latin,39507,90,-51,False
+gemini-4-carbon,ces_Latn,Czech,Latn,latin,39552,14,26,False
+gemini-4-carbon,afr_Latn,Afrikaans,Latn,latin,40003,72,-31,False
+gemini-4-carbon,vec_Latn,Venetian,Latn,latin,40034,191,-149,True
+gemini-4-carbon,ben_Beng,Bengali,Beng,rare,40067,40,3,False
+gemini-4-carbon,tha_Thai,Thai,Thai,rare,40099,29,15,False
+gemini-4-carbon,min_Latn,Minangkabau,Latn,latin,40152,157,-112,False
+gemini-4-carbon,npi_Deva,Nepali,Deva,common,40489,43,3,False
+gemini-4-carbon,ary_Arab,Moroccan Arabic,Arab,common,40670,137,-90,False
+gemini-4-carbon,sun_Latn,Sundanese,Latn,latin,40749,107,-59,False
+gemini-4-carbon,hat_Latn,Haitian Creole,Latn,latin,40754,96,-47,False
+gemini-4-carbon,cat_Latn,Catalan,Latn,latin,40816,36,14,False
+gemini-4-carbon,slv_Latn,Slovenian,Latn,latin,40867,38,13,False
+gemini-4-carbon,kea_Latn,Kabuverdianu,Latn,latin,41010,197,-145,False
+gemini-4-carbon,ron_Latn,Romanian,Latn,latin,41169,22,31,False
+gemini-4-carbon,ban_Latn,Balinese,Latn,latin,41551,165,-111,False
+gemini-4-carbon,slk_Latn,Slovak,Latn,latin,41870,27,28,False
+gemini-4-carbon,mar_Deva,Marathi,Deva,common,42029,56,0,False
+gemini-4-carbon,pap_Latn,Papiamento,Latn,latin,42211,195,-138,False
+gemini-4-carbon,est_Latn,Estonian,Latn,latin,42256,39,19,False
+gemini-4-carbon,bul_Cyrl,Bulgarian,Cyrl,common,42551,31,28,False
+gemini-4-carbon,awa_Deva,Awadhi,Deva,common,42740,138,-78,False
+gemini-4-carbon,ukr_Cyrl,Ukrainian,Cyrl,common,42804,18,43,False
+gemini-4-carbon,epo_Latn,Esperanto,Latn,latin,43011,76,-14,False
+gemini-4-carbon,fin_Latn,Finnish,Latn,latin,43075,28,35,False
+gemini-4-carbon,lim_Latn,Limburgan,Latn,latin,43148,189,-125,False
+gemini-4-carbon,mag_Deva,Magahi,Deva,common,43210,141,-76,False
+gemini-4-carbon,hne_Deva,Chhattisgarhi,Deva,common,43624,142,-76,False
+gemini-4-carbon,heb_Hebr,Hebrew,Hebr,rare,43783,32,35,False
+gemini-4-carbon,hun_Latn,Hungarian,Latn,latin,44058,24,44,False
+gemini-4-carbon,fuv_Latn,Nigerian Fulfulde,Latn,latin,44112,143,-74,False
+gemini-4-carbon,urd_Arab,Urdu,Arab,common,44182,53,17,False
+gemini-4-carbon,swh_Latn,Swahili,Latn,latin,44268,69,2,False
+gemini-4-carbon,oci_Latn,Occitan,Latn,latin,44276,87,-15,False
+gemini-4-carbon,lit_Latn,Lithuanian,Latn,latin,44922,37,36,False
+gemini-4-carbon,bho_Deva,Bhojpuri,Deva,common,45083,136,-62,False
+gemini-4-carbon,fur_Latn,Friulian,Latn,latin,45131,203,-128,False
+gemini-4-carbon,mkd_Cyrl,Macedonian,Cyrl,common,45465,52,24,False
+gemini-4-carbon,luo_Latn,Luo,Latn,latin,45688,162,-85,False
+gemini-4-carbon,eus_Latn,Basque,Latn,latin,45778,50,28,False
+gemini-4-carbon,wol_Latn,Wolof,Latn,latin,45963,121,-42,False
+gemini-4-carbon,srp_Cyrl,Serbian,Cyrl,common,46013,33,47,False
+gemini-4-carbon,crh_Latn,Crimean Tatar,Latn,latin,46256,194,-113,False
+gemini-4-carbon,lin_Latn,Lingala,Latn,latin,46444,119,-37,False
+gemini-4-carbon,lua_Latn,Luba-Lulua,Latn,latin,46554,149,-66,False
+gemini-4-carbon,hau_Latn,Hausa,Latn,latin,46638,93,-9,False
+gemini-4-carbon,tam_Taml,Tamil,Taml,rare,46949,47,38,False
+gemini-4-carbon,ceb_Latn,Cebuano,Latn,latin,46986,97,-11,False
+gemini-4-carbon,isl_Latn,Icelandic,Latn,latin,47053,51,36,False
+gemini-4-carbon,ace_Latn,Achinese,Latn,latin,47306,170,-82,False
+gemini-4-carbon,mai_Deva,Maithili,Deva,common,47338,139,-50,False
+gemini-4-carbon,bug_Latn,Buginese,Latn,latin,47435,166,-76,False
+gemini-4-carbon,lus_Latn,Mizo,Latn,latin,47454,192,-101,False
+gemini-4-carbon,cjk_Latn,Chokwe,Latn,latin,47783,187,-95,False
+gemini-4-carbon,lug_Latn,Luganda,Latn,latin,47848,120,-27,False
+gemini-4-carbon,ltz_Latn,Luxembourgish,Latn,latin,47863,86,8,False
+gemini-4-carbon,fao_Latn,Faroese,Latn,latin,47869,80,15,False
+gemini-4-carbon,war_Latn,Waray,Latn,latin,47880,100,-4,False
+gemini-4-carbon,srd_Latn,Sardinian,Latn,latin,47964,184,-87,False
+gemini-4-carbon,scn_Latn,Sicilian,Latn,latin,47969,164,-66,False
+gemini-4-carbon,azb_Arab,South Azerbaijani,Arab,common,48000,45,54,False
+gemini-4-carbon,kon_Latn,Kongo,Latn,latin,48145,159,-59,False
+gemini-4-carbon,quy_Latn,Ayacucho Quechua,Latn,latin,48416,111,-10,False
+gemini-4-carbon,umb_Latn,Umbundu,Latn,latin,48446,151,-49,False
+gemini-4-carbon,dyu_Latn,Dyula,Latn,latin,48588,180,-77,False
+gemini-4-carbon,tgl_Latn,Tagalog,Latn,latin,48683,67,37,False
+gemini-4-carbon,san_Deva,Sanskrit,Deva,common,48823,94,11,False
+gemini-4-carbon,ilo_Latn,Ilocano,Latn,latin,49035,148,-42,False
+gemini-4-carbon,lij_Latn,Ligurian,Latn,latin,49115,196,-89,False
+gemini-4-carbon,szl_Latn,Silesian,Latn,latin,49332,200,-92,False
+gemini-4-carbon,als_Latn,Tosk Albanian,Latn,latin,49342,46,63,False
+gemini-4-carbon,lvs_Latn,Standard Latvian,Latn,latin,49389,41,69,False
+gemini-4-carbon,sag_Latn,Sango,Latn,latin,49390,118,-7,False
+gemini-4-carbon,nya_Latn,Chichewa,Latn,latin,49444,114,-2,False
+gemini-4-carbon,kam_Latn,Kamba,Latn,latin,49524,167,-54,False
+gemini-4-carbon,lmo_Latn,Lombard,Latn,latin,49571,172,-58,False
+gemini-4-carbon,dik_Latn,Southwestern Dinka,Latn,latin,49882,201,-86,False
+gemini-4-carbon,sna_Latn,Shona,Latn,latin,49949,109,7,False
+gemini-4-carbon,ltg_Latn,Latgalian,Latn,latin,49962,202,-85,False
+gemini-4-carbon,kmb_Latn,Kimbundu,Latn,latin,49968,156,-38,False
+gemini-4-carbon,tel_Telu,Telugu,Telu,rare,50002,59,60,False
+gemini-4-carbon,taq_Latn,Tamasheq,Latn,latin,50451,198,-78,False
+gemini-4-carbon,som_Latn,Somali,Latn,latin,50494,81,40,False
+gemini-4-carbon,tpi_Latn,Tok Pisin,Latn,latin,50546,163,-41,False
+gemini-4-carbon,xho_Latn,Xhosa,Latn,latin,50691,110,13,False
+gemini-4-carbon,grn_Latn,Guarani,Latn,latin,50835,113,11,False
+gemini-4-carbon,fij_Latn,Fijian,Latn,latin,51037,125,0,False
+gemini-4-carbon,uzn_Latn,Northern Uzbek,Latn,latin,51066,57,69,False
+gemini-4-carbon,azj_Latn,North Azerbaijani,Latn,latin,51501,147,-20,False
+gemini-4-carbon,ssw_Latn,Swati,Latn,latin,51552,130,-2,False
+gemini-4-carbon,run_Latn,Rundi,Latn,latin,52063,124,5,False
+gemini-4-carbon,ayr_Latn,Central Aymara,Latn,latin,52467,127,3,False
+gemini-4-carbon,nso_Latn,Sepedi,Latn,latin,52653,126,5,False
+gemini-4-carbon,knc_Latn,Central Kanuri,Latn,latin,52661,176,-44,False
+gemini-4-carbon,kin_Latn,Kinyarwanda,Latn,latin,52757,95,38,False
+gemini-4-carbon,zul_Latn,Zulu,Latn,latin,52991,105,29,False
+gemini-4-carbon,mos_Latn,Mossi,Latn,latin,53222,155,-20,False
+gemini-4-carbon,cym_Latn,Welsh,Latn,latin,53366,70,66,False
+gemini-4-carbon,kmr_Latn,Northern Kurdish,Latn,latin,53458,78,59,False
+gemini-4-carbon,tuk_Latn,Turkmen,Latn,latin,54125,89,49,False
+gemini-4-carbon,mal_Mlym,Malayalam,Mlym,rare,54160,58,81,False
+gemini-4-carbon,pbt_Arab,Southern Pashto,Arab,common,54253,84,56,False
+gemini-4-carbon,sot_Latn,Sesotho,Latn,latin,54372,115,26,False
+gemini-4-carbon,bem_Latn,Bemba,Latn,latin,54503,161,-19,False
+gemini-4-carbon,kab_Latn,Kabyle,Latn,latin,54625,175,-32,False
+gemini-4-carbon,guj_Gujr,Gujarati,Gujr,rare,54861,65,79,False
+gemini-4-carbon,plt_Latn,Plateau Malagasy,Latn,latin,54935,83,62,False
+gemini-4-carbon,twi_Latn,Twi,Latn,latin,54987,154,-8,False
+gemini-4-carbon,bam_Latn,Bambara,Latn,latin,55176,153,-6,False
+gemini-4-carbon,mlt_Latn,Maltese,Latn,latin,55206,91,57,False
+gemini-4-carbon,kas_Deva,Kashmiri,Deva,common,55247,132,17,False
+gemini-4-carbon,mri_Latn,Maori,Latn,latin,55299,101,49,False
+gemini-4-carbon,tso_Latn,Tsonga,Latn,latin,55322,129,22,False
+gemini-4-carbon,kir_Cyrl,Kyrgyz,Cyrl,common,55759,66,86,False
+gemini-4-carbon,kaz_Cyrl,Kazakh,Cyrl,common,56021,49,104,False
+gemini-4-carbon,ell_Grek,Greek,Grek,rare,56334,26,128,False
+gemini-4-carbon,gle_Latn,Irish,Latn,latin,56345,77,78,False
+gemini-4-carbon,smo_Latn,Samoan,Latn,latin,56436,112,44,False
+gemini-4-carbon,kac_Latn,Kachin,Latn,latin,56436,188,-31,False
+gemini-4-carbon,gaz_Latn,West Central Oromo,Latn,latin,56514,116,42,False
+gemini-4-carbon,tsn_Latn,Tswana,Latn,latin,56872,123,36,False
+gemini-4-carbon,asm_Beng,Assamese,Beng,rare,57144,92,68,False
+gemini-4-carbon,aka_Latn,Twi,Latn,latin,57195,122,39,False
+gemini-4-carbon,snd_Arab,Sindhi,Arab,common,57533,98,64,False
+gemini-4-carbon,ibo_Latn,Igbo,Latn,latin,57865,106,57,False
+gemini-4-carbon,ewe_Latn,Ewe,Latn,latin,59450,178,-14,False
+gemini-4-carbon,kan_Knda,Kannada,Knda,rare,59707,60,105,False
+gemini-4-carbon,tat_Cyrl,Tatar,Cyrl,common,59887,74,92,False
+gemini-4-carbon,gla_Latn,Scots Gaelic,Latn,latin,60316,99,68,False
+gemini-4-carbon,tum_Latn,Tumbuka,Latn,latin,60430,181,-13,False
+gemini-4-carbon,arb_Latn,Standard Arabic,Latn,latin,60597,21,148,False
+gemini-4-carbon,khk_Cyrl,Halh Mongolian,Cyrl,common,61070,61,109,False
+gemini-4-carbon,bjn_Arab,Banjar,Arab,common,61173,169,2,False
+gemini-4-carbon,bel_Cyrl,Belarusian,Cyrl,common,61357,62,110,False
+gemini-4-carbon,kas_Arab,Kashmiri,Arab,common,62491,131,42,False
+gemini-4-carbon,ace_Arab,Achinese,Arab,common,62559,171,3,False
+gemini-4-carbon,tgk_Cyrl,Tajik,Cyrl,common,62604,79,96,False
+gemini-4-carbon,pan_Guru,Punjabi,Guru,rare,62773,73,103,False
+gemini-4-carbon,min_Arab,Minangkabau,Arab,common,63097,158,19,False
+gemini-4-carbon,knc_Arab,Central Kanuri,Arab,common,63718,177,1,False
+gemini-4-carbon,yor_Latn,Yoruba,Latn,latin,64691,104,75,False
+gemini-4-carbon,ckb_Arab,Sorani Kurdish,Arab,common,65211,146,34,False
+gemini-4-carbon,ory_Orya,Odia,Orya,rare,65509,75,106,False
+gemini-4-carbon,bak_Cyrl,Bashkir,Cyrl,common,66532,88,94,False
+gemini-4-carbon,kik_Latn,Kikuyu,Latn,latin,67978,152,31,False
+gemini-4-carbon,amh_Ethi,Amharic,Ethi,rare,68676,85,99,False
+gemini-4-carbon,hye_Armn,Armenian,Armn,rare,71950,55,130,True
+gemini-4-carbon,kat_Geor,Georgian,Geor,rare,71973,48,138,True
+gemini-4-carbon,mni_Beng,Meiteilon (Manipuri),Beng,rare,74136,182,5,False
+gemini-4-carbon,fon_Latn,Fon,Latn,latin,74528,179,9,False
+gemini-4-carbon,ydd_Hebr,Eastern Yiddish,Hebr,rare,74829,102,87,False
+gemini-4-carbon,nus_Latn,Nuer,Latn,latin,77255,190,0,False
+gemini-4-carbon,tir_Ethi,Tigrinya,Ethi,rare,78734,117,74,False
+gemini-4-carbon,mya_Mymr,Myanmar (Burmese),Mymr,rare,84558,63,129,True
+gemini-4-carbon,uig_Arab,Uyghur,Arab,common,85261,103,90,False
+gemini-4-carbon,sin_Sinh,Sinhala,Sinh,rare,85962,71,123,False
+gemini-4-carbon,kbp_Latn,Kabiyè,Latn,latin,87543,186,9,False
+gemini-4-carbon,lao_Laoo,Lao,Laoo,rare,90294,82,114,False
+gemini-4-carbon,khm_Khmr,Khmer,Khmr,rare,96039,68,129,False
+gemini-4-carbon,tzm_Tfng,Central Atlas Tamazight,Tfng,rare,114646,174,24,False
+gemini-4-carbon,bod_Tibt,Tibetan,Tibt,rare,120599,108,91,False
+gemini-4-carbon,taq_Tfng,Tamasheq,Tfng,rare,125687,199,1,False
+gemini-4-carbon,sat_Olck,Santali,Olck,rare,133858,160,41,False
+gemini-4-carbon,dzo_Tibt,Dzongkha,Tibt,rare,136173,128,74,False
+gemini-4-carbon,shn_Mymr,Shan,Mymr,rare,150581,173,30,False
+mistralai/Mistral-Large-4-1T-A52B,eng_Latn,English,Latn,latin,26399,1,0,False
+mistralai/Mistral-Large-4-1T-A52B,por_Latn,Portuguese,Latn,latin,30606,9,-7,False
+mistralai/Mistral-Large-4-1T-A52B,nld_Latn,Dutch,Latn,latin,31137,12,-9,False
+mistralai/Mistral-Large-4-1T-A52B,ita_Latn,Italian,Latn,latin,32695,10,-6,False
+mistralai/Mistral-Large-4-1T-A52B,deu_Latn,German,Latn,latin,32739,3,2,False
+mistralai/Mistral-Large-4-1T-A52B,zho_Hans,Chinese,Hans,rare,33035,7,-1,False
+mistralai/Mistral-Large-4-1T-A52B,spa_Latn,Spanish,Latn,latin,33255,6,1,False
+mistralai/Mistral-Large-4-1T-A52B,ind_Latn,Indonesian,Latn,latin,33290,15,-7,False
+mistralai/Mistral-Large-4-1T-A52B,apc_Arab,North Levantine Arabic,Arab,common,33410,135,-126,False
+mistralai/Mistral-Large-4-1T-A52B,fra_Latn,French,Latn,latin,33788,5,5,False
+mistralai/Mistral-Large-4-1T-A52B,glg_Latn,Galician,Latn,latin,33920,54,-43,False
+mistralai/Mistral-Large-4-1T-A52B,zsm_Latn,Standard Malay,Latn,latin,34046,42,-30,False
+mistralai/Mistral-Large-4-1T-A52B,arz_Arab,Egyptian Arabic,Arab,common,34049,134,-121,False
+mistralai/Mistral-Large-4-1T-A52B,arb_Arab,Standard Arabic,Arab,common,34173,20,-6,False
+mistralai/Mistral-Large-4-1T-A52B,acq_Arab,Ta'Izzi-Adeni Arabic,Arab,common,34197,145,-130,False
+mistralai/Mistral-Large-4-1T-A52B,ars_Arab,Najdi Arabic,Arab,common,34270,185,-169,True
+mistralai/Mistral-Large-4-1T-A52B,acm_Arab,Mesopotamian Arabic,Arab,common,34311,140,-123,False
+mistralai/Mistral-Large-4-1T-A52B,tur_Latn,Turkish,Latn,latin,34548,13,5,False
+mistralai/Mistral-Large-4-1T-A52B,prs_Arab,Dari,Arab,common,34751,150,-131,False
+mistralai/Mistral-Large-4-1T-A52B,aeb_Arab,Tunisian Arabic,Arab,common,35116,144,-124,False
+mistralai/Mistral-Large-4-1T-A52B,kaz_Cyrl,Kazakh,Cyrl,common,35223,49,-28,False
+mistralai/Mistral-Large-4-1T-A52B,kir_Cyrl,Kyrgyz,Cyrl,common,35597,66,-44,False
+mistralai/Mistral-Large-4-1T-A52B,heb_Hebr,Hebrew,Hebr,rare,36010,32,-9,False
+mistralai/Mistral-Large-4-1T-A52B,pes_Arab,Iranian Persian,Arab,common,36080,25,-1,False
+mistralai/Mistral-Large-4-1T-A52B,tat_Cyrl,Tatar,Cyrl,common,36086,74,-49,False
+mistralai/Mistral-Large-4-1T-A52B,ast_Latn,Asturian,Latn,latin,36208,193,-167,True
+mistralai/Mistral-Large-4-1T-A52B,afr_Latn,Afrikaans,Latn,latin,36296,72,-45,False
+mistralai/Mistral-Large-4-1T-A52B,ary_Arab,Moroccan Arabic,Arab,common,36527,137,-109,False
+mistralai/Mistral-Large-4-1T-A52B,kor_Hang,Korean,Hang,rare,36600,17,12,False
+mistralai/Mistral-Large-4-1T-A52B,azj_Latn,North Azerbaijani,Latn,latin,36804,147,-117,False
+mistralai/Mistral-Large-4-1T-A52B,rus_Cyrl,Russian,Cyrl,common,36941,2,29,False
+mistralai/Mistral-Large-4-1T-A52B,khk_Cyrl,Halh Mongolian,Cyrl,common,36954,61,-29,False
+mistralai/Mistral-Large-4-1T-A52B,vie_Latn,Vietnamese,Latn,latin,37077,16,17,False
+mistralai/Mistral-Large-4-1T-A52B,nob_Latn,Norwegian Bokmål,Latn,latin,37149,30,4,False
+mistralai/Mistral-Large-4-1T-A52B,swe_Latn,Swedish,Latn,latin,37268,19,16,False
+mistralai/Mistral-Large-4-1T-A52B,uzn_Latn,Northern Uzbek,Latn,latin,37477,57,-21,False
+mistralai/Mistral-Large-4-1T-A52B,pag_Latn,Pangasinan,Latn,latin,37949,183,-146,False
+mistralai/Mistral-Large-4-1T-A52B,yue_Hant,Yue Chinese,Hant,rare,37972,133,-95,False
+mistralai/Mistral-Large-4-1T-A52B,jav_Latn,Javanese,Latn,latin,38074,90,-51,False
+mistralai/Mistral-Large-4-1T-A52B,sun_Latn,Sundanese,Latn,latin,38111,107,-67,False
+mistralai/Mistral-Large-4-1T-A52B,nno_Latn,Norwegian Nynorsk,Latn,latin,38270,64,-23,False
+mistralai/Mistral-Large-4-1T-A52B,bak_Cyrl,Bashkir,Cyrl,common,38300,88,-46,False
+mistralai/Mistral-Large-4-1T-A52B,snd_Arab,Sindhi,Arab,common,38389,98,-55,False
+mistralai/Mistral-Large-4-1T-A52B,dan_Latn,Danish,Latn,latin,38512,23,21,False
+mistralai/Mistral-Large-4-1T-A52B,vec_Latn,Venetian,Latn,latin,38774,191,-146,False
+mistralai/Mistral-Large-4-1T-A52B,cat_Latn,Catalan,Latn,latin,38826,36,10,False
+mistralai/Mistral-Large-4-1T-A52B,bjn_Latn,Banjar,Latn,latin,38872,168,-121,False
+mistralai/Mistral-Large-4-1T-A52B,zho_Hant,Chinese,Hant,rare,39220,8,40,False
+mistralai/Mistral-Large-4-1T-A52B,tuk_Latn,Turkmen,Latn,latin,39393,89,-40,False
+mistralai/Mistral-Large-4-1T-A52B,kea_Latn,Kabuverdianu,Latn,latin,40048,197,-147,True
+mistralai/Mistral-Large-4-1T-A52B,kmr_Latn,Northern Kurdish,Latn,latin,40124,78,-27,False
+mistralai/Mistral-Large-4-1T-A52B,epo_Latn,Esperanto,Latn,latin,40148,76,-24,False
+mistralai/Mistral-Large-4-1T-A52B,hat_Latn,Haitian Creole,Latn,latin,40269,96,-43,False
+mistralai/Mistral-Large-4-1T-A52B,npi_Deva,Nepali,Deva,common,40383,43,11,False
+mistralai/Mistral-Large-4-1T-A52B,ckb_Arab,Sorani Kurdish,Arab,common,40533,146,-91,False
+mistralai/Mistral-Large-4-1T-A52B,urd_Arab,Urdu,Arab,common,40915,53,3,False
+mistralai/Mistral-Large-4-1T-A52B,min_Latn,Minangkabau,Latn,latin,40921,157,-100,False
+mistralai/Mistral-Large-4-1T-A52B,ben_Beng,Bengali,Beng,rare,40963,40,18,False
+mistralai/Mistral-Large-4-1T-A52B,mar_Deva,Marathi,Deva,common,40969,56,3,False
+mistralai/Mistral-Large-4-1T-A52B,ceb_Latn,Cebuano,Latn,latin,41253,97,-37,False
+mistralai/Mistral-Large-4-1T-A52B,lim_Latn,Limburgan,Latn,latin,41317,189,-128,False
+mistralai/Mistral-Large-4-1T-A52B,pap_Latn,Papiamento,Latn,latin,41367,195,-133,False
+mistralai/Mistral-Large-4-1T-A52B,hrv_Latn,Croatian,Latn,latin,41437,35,28,False
+mistralai/Mistral-Large-4-1T-A52B,bos_Latn,Bosnian,Latn,latin,41793,44,20,False
+mistralai/Mistral-Large-4-1T-A52B,eus_Latn,Basque,Latn,latin,41813,50,15,False
+mistralai/Mistral-Large-4-1T-A52B,uig_Arab,Uyghur,Arab,common,41999,103,-37,False
+mistralai/Mistral-Large-4-1T-A52B,ban_Latn,Balinese,Latn,latin,42088,165,-98,False
+mistralai/Mistral-Large-4-1T-A52B,tgk_Cyrl,Tajik,Cyrl,common,42109,79,-11,False
+mistralai/Mistral-Large-4-1T-A52B,est_Latn,Estonian,Latn,latin,42169,39,30,False
+mistralai/Mistral-Large-4-1T-A52B,oci_Latn,Occitan,Latn,latin,42216,87,-17,False
+mistralai/Mistral-Large-4-1T-A52B,hin_Deva,Hindi,Deva,common,42234,34,37,False
+mistralai/Mistral-Large-4-1T-A52B,azb_Arab,South Azerbaijani,Arab,common,42255,45,27,False
+mistralai/Mistral-Large-4-1T-A52B,crh_Latn,Crimean Tatar,Latn,latin,42420,194,-121,False
+mistralai/Mistral-Large-4-1T-A52B,swh_Latn,Swahili,Latn,latin,42515,69,5,False
+mistralai/Mistral-Large-4-1T-A52B,slv_Latn,Slovenian,Latn,latin,42928,38,37,False
+mistralai/Mistral-Large-4-1T-A52B,pbt_Arab,Southern Pashto,Arab,common,43199,84,-8,False
+mistralai/Mistral-Large-4-1T-A52B,bul_Cyrl,Bulgarian,Cyrl,common,43420,31,46,False
+mistralai/Mistral-Large-4-1T-A52B,jpn_Jpan,Japanese,Jpan,rare,43427,4,74,False
+mistralai/Mistral-Large-4-1T-A52B,asm_Beng,Assamese,Beng,rare,43568,92,-13,False
+mistralai/Mistral-Large-4-1T-A52B,fur_Latn,Friulian,Latn,latin,43736,203,-123,False
+mistralai/Mistral-Large-4-1T-A52B,ron_Latn,Romanian,Latn,latin,43770,22,59,False
+mistralai/Mistral-Large-4-1T-A52B,war_Latn,Waray,Latn,latin,43953,100,-18,False
+mistralai/Mistral-Large-4-1T-A52B,ltz_Latn,Luxembourgish,Latn,latin,44043,86,-3,False
+mistralai/Mistral-Large-4-1T-A52B,mkd_Cyrl,Macedonian,Cyrl,common,44127,52,32,False
+mistralai/Mistral-Large-4-1T-A52B,kat_Geor,Georgian,Geor,rare,44181,48,37,False
+mistralai/Mistral-Large-4-1T-A52B,hye_Armn,Armenian,Armn,rare,44240,55,31,False
+mistralai/Mistral-Large-4-1T-A52B,tgl_Latn,Tagalog,Latn,latin,44380,67,20,False
+mistralai/Mistral-Large-4-1T-A52B,fuv_Latn,Nigerian Fulfulde,Latn,latin,44449,143,-55,False
+mistralai/Mistral-Large-4-1T-A52B,srp_Cyrl,Serbian,Cyrl,common,44512,33,56,False
+mistralai/Mistral-Large-4-1T-A52B,fin_Latn,Finnish,Latn,latin,44594,28,62,False
+mistralai/Mistral-Large-4-1T-A52B,isl_Latn,Icelandic,Latn,latin,44780,51,40,False
+mistralai/Mistral-Large-4-1T-A52B,ces_Latn,Czech,Latn,latin,44853,14,78,False
+mistralai/Mistral-Large-4-1T-A52B,lit_Latn,Lithuanian,Latn,latin,45014,37,56,False
+mistralai/Mistral-Large-4-1T-A52B,wol_Latn,Wolof,Latn,latin,45061,121,-27,False
+mistralai/Mistral-Large-4-1T-A52B,tam_Taml,Tamil,Taml,rare,45063,47,48,False
+mistralai/Mistral-Large-4-1T-A52B,luo_Latn,Luo,Latn,latin,45084,162,-66,False
+mistralai/Mistral-Large-4-1T-A52B,awa_Deva,Awadhi,Deva,common,45568,138,-41,False
+mistralai/Mistral-Large-4-1T-A52B,lij_Latn,Ligurian,Latn,latin,45584,196,-98,False
+mistralai/Mistral-Large-4-1T-A52B,lin_Latn,Lingala,Latn,latin,45707,119,-20,False
+mistralai/Mistral-Large-4-1T-A52B,ukr_Cyrl,Ukrainian,Cyrl,common,45757,18,82,False
+mistralai/Mistral-Large-4-1T-A52B,slk_Latn,Slovak,Latn,latin,46170,27,74,False
+mistralai/Mistral-Large-4-1T-A52B,srd_Latn,Sardinian,Latn,latin,46323,184,-82,False
+mistralai/Mistral-Large-4-1T-A52B,scn_Latn,Sicilian,Latn,latin,46326,164,-61,False
+mistralai/Mistral-Large-4-1T-A52B,guj_Gujr,Gujarati,Gujr,rare,46365,65,39,False
+mistralai/Mistral-Large-4-1T-A52B,lua_Latn,Luba-Lulua,Latn,latin,46418,149,-44,False
+mistralai/Mistral-Large-4-1T-A52B,ilo_Latn,Ilocano,Latn,latin,46518,148,-42,False
+mistralai/Mistral-Large-4-1T-A52B,sin_Sinh,Sinhala,Sinh,rare,46527,71,36,False
+mistralai/Mistral-Large-4-1T-A52B,fao_Latn,Faroese,Latn,latin,46563,80,28,False
+mistralai/Mistral-Large-4-1T-A52B,hne_Deva,Chhattisgarhi,Deva,common,46614,142,-33,False
+mistralai/Mistral-Large-4-1T-A52B,bug_Latn,Buginese,Latn,latin,46687,166,-56,False
+mistralai/Mistral-Large-4-1T-A52B,mag_Deva,Magahi,Deva,common,46812,141,-30,False
+mistralai/Mistral-Large-4-1T-A52B,hau_Latn,Hausa,Latn,latin,47052,93,19,False
+mistralai/Mistral-Large-4-1T-A52B,san_Deva,Sanskrit,Deva,common,47146,94,19,False
+mistralai/Mistral-Large-4-1T-A52B,pol_Latn,Polish,Latn,latin,47178,11,103,False
+mistralai/Mistral-Large-4-1T-A52B,kon_Latn,Kongo,Latn,latin,47206,159,-44,False
+mistralai/Mistral-Large-4-1T-A52B,tel_Telu,Telugu,Telu,rare,47215,59,57,False
+mistralai/Mistral-Large-4-1T-A52B,als_Latn,Tosk Albanian,Latn,latin,47265,46,71,False
+mistralai/Mistral-Large-4-1T-A52B,cjk_Latn,Chokwe,Latn,latin,47282,187,-69,False
+mistralai/Mistral-Large-4-1T-A52B,hun_Latn,Hungarian,Latn,latin,47290,24,95,False
+mistralai/Mistral-Large-4-1T-A52B,ace_Latn,Achinese,Latn,latin,47469,170,-50,False
+mistralai/Mistral-Large-4-1T-A52B,lus_Latn,Mizo,Latn,latin,47534,192,-71,False
+mistralai/Mistral-Large-4-1T-A52B,lug_Latn,Luganda,Latn,latin,47633,120,2,False
+mistralai/Mistral-Large-4-1T-A52B,lmo_Latn,Lombard,Latn,latin,47647,172,-49,False
+mistralai/Mistral-Large-4-1T-A52B,lvs_Latn,Standard Latvian,Latn,latin,47920,41,83,False
+mistralai/Mistral-Large-4-1T-A52B,umb_Latn,Umbundu,Latn,latin,48091,151,-26,False
+mistralai/Mistral-Large-4-1T-A52B,pan_Guru,Punjabi,Guru,rare,48196,73,53,False
+mistralai/Mistral-Large-4-1T-A52B,quy_Latn,Ayacucho Quechua,Latn,latin,48281,111,16,False
+mistralai/Mistral-Large-4-1T-A52B,kan_Knda,Kannada,Knda,rare,48362,60,68,False
+mistralai/Mistral-Large-4-1T-A52B,bho_Deva,Bhojpuri,Deva,common,48559,136,-7,False
+mistralai/Mistral-Large-4-1T-A52B,dyu_Latn,Dyula,Latn,latin,48585,180,-50,False
+mistralai/Mistral-Large-4-1T-A52B,sag_Latn,Sango,Latn,latin,48656,118,13,False
+mistralai/Mistral-Large-4-1T-A52B,kam_Latn,Kamba,Latn,latin,48688,167,-35,False
+mistralai/Mistral-Large-4-1T-A52B,grn_Latn,Guarani,Latn,latin,48839,113,20,False
+mistralai/Mistral-Large-4-1T-A52B,cym_Latn,Welsh,Latn,latin,49408,70,64,False
+mistralai/Mistral-Large-4-1T-A52B,nya_Latn,Chichewa,Latn,latin,49592,114,21,False
+mistralai/Mistral-Large-4-1T-A52B,mai_Deva,Maithili,Deva,common,49823,139,-3,False
+mistralai/Mistral-Large-4-1T-A52B,mlt_Latn,Maltese,Latn,latin,49915,91,46,False
+mistralai/Mistral-Large-4-1T-A52B,ltg_Latn,Latgalian,Latn,latin,49962,202,-64,False
+mistralai/Mistral-Large-4-1T-A52B,kmb_Latn,Kimbundu,Latn,latin,49989,156,-17,False
+mistralai/Mistral-Large-4-1T-A52B,plt_Latn,Plateau Malagasy,Latn,latin,50188,83,57,False
+mistralai/Mistral-Large-4-1T-A52B,sna_Latn,Shona,Latn,latin,50418,109,32,False
+mistralai/Mistral-Large-4-1T-A52B,ory_Orya,Odia,Orya,rare,50619,75,67,False
+mistralai/Mistral-Large-4-1T-A52B,tpi_Latn,Tok Pisin,Latn,latin,50670,163,-20,False
+mistralai/Mistral-Large-4-1T-A52B,dik_Latn,Southwestern Dinka,Latn,latin,51002,201,-57,False
+mistralai/Mistral-Large-4-1T-A52B,xho_Latn,Xhosa,Latn,latin,51105,110,35,False
+mistralai/Mistral-Large-4-1T-A52B,bod_Tibt,Tibetan,Tibt,rare,51161,108,38,False
+mistralai/Mistral-Large-4-1T-A52B,som_Latn,Somali,Latn,latin,51200,81,66,False
+mistralai/Mistral-Large-4-1T-A52B,gle_Latn,Irish,Latn,latin,51285,77,71,False
+mistralai/Mistral-Large-4-1T-A52B,mal_Mlym,Malayalam,Mlym,rare,51435,58,91,False
+mistralai/Mistral-Large-4-1T-A52B,ayr_Latn,Central Aymara,Latn,latin,51475,127,23,False
+mistralai/Mistral-Large-4-1T-A52B,run_Latn,Rundi,Latn,latin,51485,124,27,False
+mistralai/Mistral-Large-4-1T-A52B,fij_Latn,Fijian,Latn,latin,51562,125,27,False
+mistralai/Mistral-Large-4-1T-A52B,ssw_Latn,Swati,Latn,latin,51954,130,23,False
+mistralai/Mistral-Large-4-1T-A52B,kin_Latn,Kinyarwanda,Latn,latin,52232,95,59,False
+mistralai/Mistral-Large-4-1T-A52B,taq_Latn,Tamasheq,Latn,latin,52457,198,-43,False
+mistralai/Mistral-Large-4-1T-A52B,nso_Latn,Sepedi,Latn,latin,52819,126,30,False
+mistralai/Mistral-Large-4-1T-A52B,szl_Latn,Silesian,Latn,latin,53199,200,-43,False
+mistralai/Mistral-Large-4-1T-A52B,zul_Latn,Zulu,Latn,latin,53783,105,53,False
+mistralai/Mistral-Large-4-1T-A52B,sot_Latn,Sesotho,Latn,latin,54537,115,44,False
+mistralai/Mistral-Large-4-1T-A52B,mos_Latn,Mossi,Latn,latin,54555,155,5,False
+mistralai/Mistral-Large-4-1T-A52B,mri_Latn,Maori,Latn,latin,54681,101,60,False
+mistralai/Mistral-Large-4-1T-A52B,smo_Latn,Samoan,Latn,latin,54745,112,50,False
+mistralai/Mistral-Large-4-1T-A52B,bem_Latn,Bemba,Latn,latin,54826,161,2,False
+mistralai/Mistral-Large-4-1T-A52B,knc_Latn,Central Kanuri,Latn,latin,54936,176,-12,False
+mistralai/Mistral-Large-4-1T-A52B,gla_Latn,Scots Gaelic,Latn,latin,55100,99,66,False
+mistralai/Mistral-Large-4-1T-A52B,tso_Latn,Tsonga,Latn,latin,55255,129,37,False
+mistralai/Mistral-Large-4-1T-A52B,kac_Latn,Kachin,Latn,latin,55351,188,-21,False
+mistralai/Mistral-Large-4-1T-A52B,amh_Ethi,Amharic,Ethi,rare,55507,85,83,False
+mistralai/Mistral-Large-4-1T-A52B,ibo_Latn,Igbo,Latn,latin,56377,106,63,False
+mistralai/Mistral-Large-4-1T-A52B,kab_Latn,Kabyle,Latn,latin,56421,175,-5,False
+mistralai/Mistral-Large-4-1T-A52B,gaz_Latn,West Central Oromo,Latn,latin,56883,116,55,False
+mistralai/Mistral-Large-4-1T-A52B,tsn_Latn,Tswana,Latn,latin,56932,123,49,False
+mistralai/Mistral-Large-4-1T-A52B,bel_Cyrl,Belarusian,Cyrl,common,57872,62,111,False
+mistralai/Mistral-Large-4-1T-A52B,twi_Latn,Twi,Latn,latin,58026,154,20,False
+mistralai/Mistral-Large-4-1T-A52B,arb_Latn,Standard Arabic,Latn,latin,58339,21,154,False
+mistralai/Mistral-Large-4-1T-A52B,kas_Deva,Kashmiri,Deva,common,58420,132,44,False
+mistralai/Mistral-Large-4-1T-A52B,bam_Latn,Bambara,Latn,latin,59003,153,24,False
+mistralai/Mistral-Large-4-1T-A52B,bjn_Arab,Banjar,Arab,common,59622,169,9,False
+mistralai/Mistral-Large-4-1T-A52B,ydd_Hebr,Eastern Yiddish,Hebr,rare,59808,102,77,False
+mistralai/Mistral-Large-4-1T-A52B,knc_Arab,Central Kanuri,Arab,common,59820,177,3,False
+mistralai/Mistral-Large-4-1T-A52B,min_Arab,Minangkabau,Arab,common,60619,158,23,False
+mistralai/Mistral-Large-4-1T-A52B,ace_Arab,Achinese,Arab,common,60625,171,11,False
+mistralai/Mistral-Large-4-1T-A52B,tum_Latn,Tumbuka,Latn,latin,61219,181,2,False
+mistralai/Mistral-Large-4-1T-A52B,ell_Grek,Greek,Grek,rare,61933,26,158,True
+mistralai/Mistral-Large-4-1T-A52B,aka_Latn,Twi,Latn,latin,62633,122,63,False
+mistralai/Mistral-Large-4-1T-A52B,kas_Arab,Kashmiri,Arab,common,62769,131,55,False
+mistralai/Mistral-Large-4-1T-A52B,tha_Thai,Thai,Thai,rare,63897,29,158,True
+mistralai/Mistral-Large-4-1T-A52B,yor_Latn,Yoruba,Latn,latin,64593,104,84,False
+mistralai/Mistral-Large-4-1T-A52B,ewe_Latn,Ewe,Latn,latin,64761,178,11,False
+mistralai/Mistral-Large-4-1T-A52B,tir_Ethi,Tigrinya,Ethi,rare,66255,117,73,False
+mistralai/Mistral-Large-4-1T-A52B,dzo_Tibt,Dzongkha,Tibt,rare,67112,128,63,False
+mistralai/Mistral-Large-4-1T-A52B,kik_Latn,Kikuyu,Latn,latin,68312,152,40,False
+mistralai/Mistral-Large-4-1T-A52B,lao_Laoo,Lao,Laoo,rare,71777,82,111,False
+mistralai/Mistral-Large-4-1T-A52B,mni_Beng,Meiteilon (Manipuri),Beng,rare,73921,182,12,False
+mistralai/Mistral-Large-4-1T-A52B,mya_Mymr,Myanmar (Burmese),Mymr,rare,74190,63,132,True
+mistralai/Mistral-Large-4-1T-A52B,khm_Khmr,Khmer,Khmr,rare,76230,68,128,False
+mistralai/Mistral-Large-4-1T-A52B,fon_Latn,Fon,Latn,latin,81271,179,18,False
+mistralai/Mistral-Large-4-1T-A52B,nus_Latn,Nuer,Latn,latin,88236,190,8,False
+mistralai/Mistral-Large-4-1T-A52B,kbp_Latn,Kabiyè,Latn,latin,110118,186,13,False
+mistralai/Mistral-Large-4-1T-A52B,tzm_Tfng,Central Atlas Tamazight,Tfng,rare,138993,174,26,False
+mistralai/Mistral-Large-4-1T-A52B,taq_Tfng,Tamasheq,Tfng,rare,140297,199,2,False
+mistralai/Mistral-Large-4-1T-A52B,sat_Olck,Santali,Olck,rare,161466,160,42,False
+mistralai/Mistral-Large-4-1T-A52B,shn_Mymr,Shan,Mymr,rare,183103,173,30,False
+claude-fable-5-2,eng_Latn,English,Latn,latin,40751,1,0,False
+claude-fable-5-2,yue_Hant,Yue Chinese,Hant,rare,45150,133,-131,False
+claude-fable-5-2,zho_Hant,Chinese,Hant,rare,46469,8,-5,False
+claude-fable-5-2,zho_Hans,Chinese,Hans,rare,47249,7,-3,False
+claude-fable-5-2,srp_Cyrl,Serbian,Cyrl,common,51543,33,-28,False
+claude-fable-5-2,jpn_Jpan,Japanese,Jpan,rare,52111,4,2,False
+claude-fable-5-2,bul_Cyrl,Bulgarian,Cyrl,common,52353,31,-24,False
+claude-fable-5-2,swe_Latn,Swedish,Latn,latin,54000,19,-11,False
+claude-fable-5-2,mkd_Cyrl,Macedonian,Cyrl,common,54876,52,-43,False
+claude-fable-5-2,rus_Cyrl,Russian,Cyrl,common,55141,2,8,False
+claude-fable-5-2,ukr_Cyrl,Ukrainian,Cyrl,common,55788,18,-7,False
+claude-fable-5-2,por_Latn,Portuguese,Latn,latin,56090,9,3,False
+claude-fable-5-2,nob_Latn,Norwegian Bokmål,Latn,latin,56361,30,-17,False
+claude-fable-5-2,dan_Latn,Danish,Latn,latin,56567,23,-9,False
+claude-fable-5-2,ast_Latn,Asturian,Latn,latin,56697,193,-178,True
+claude-fable-5-2,cat_Latn,Catalan,Latn,latin,57208,36,-20,False
+claude-fable-5-2,glg_Latn,Galician,Latn,latin,57421,54,-37,False
+claude-fable-5-2,ces_Latn,Czech,Latn,latin,57835,14,4,False
+claude-fable-5-2,nno_Latn,Norwegian Nynorsk,Latn,latin,57882,64,-45,False
+claude-fable-5-2,vec_Latn,Venetian,Latn,latin,59532,191,-171,True
+claude-fable-5-2,spa_Latn,Spanish,Latn,latin,59597,6,15,False
+claude-fable-5-2,hrv_Latn,Croatian,Latn,latin,59614,35,-13,False
+claude-fable-5-2,pag_Latn,Pangasinan,Latn,latin,59993,183,-160,False
+claude-fable-5-2,fra_Latn,French,Latn,latin,60374,5,19,False
+claude-fable-5-2,bos_Latn,Bosnian,Latn,latin,60548,44,-19,False
+claude-fable-5-2,slv_Latn,Slovenian,Latn,latin,60920,38,-12,False
+claude-fable-5-2,ron_Latn,Romanian,Latn,latin,61640,22,5,False
+claude-fable-5-2,ita_Latn,Italian,Latn,latin,61796,10,18,False
+claude-fable-5-2,hat_Latn,Haitian Creole,Latn,latin,62064,96,-67,False
+claude-fable-5-2,kea_Latn,Kabuverdianu,Latn,latin,62161,197,-167,False
+claude-fable-5-2,afr_Latn,Afrikaans,Latn,latin,62269,72,-41,False
+claude-fable-5-2,nld_Latn,Dutch,Latn,latin,62336,12,20,False
+claude-fable-5-2,fur_Latn,Friulian,Latn,latin,62589,203,-170,True
+claude-fable-5-2,est_Latn,Estonian,Latn,latin,62796,39,-5,False
+claude-fable-5-2,oci_Latn,Occitan,Latn,latin,62889,87,-52,False
+claude-fable-5-2,pap_Latn,Papiamento,Latn,latin,62915,195,-159,False
+claude-fable-5-2,hun_Latn,Hungarian,Latn,latin,63593,24,13,False
+claude-fable-5-2,fuv_Latn,Nigerian Fulfulde,Latn,latin,63793,143,-105,False
+claude-fable-5-2,slk_Latn,Slovak,Latn,latin,64210,27,12,False
+claude-fable-5-2,lim_Latn,Limburgan,Latn,latin,64717,189,-149,False
+claude-fable-5-2,isl_Latn,Icelandic,Latn,latin,65229,51,-10,False
+claude-fable-5-2,pol_Latn,Polish,Latn,latin,65315,11,31,False
+claude-fable-5-2,bjn_Latn,Banjar,Latn,latin,65726,168,-125,False
+claude-fable-5-2,jav_Latn,Javanese,Latn,latin,65856,90,-46,False
+claude-fable-5-2,ind_Latn,Indonesian,Latn,latin,65925,15,30,False
+claude-fable-5-2,fao_Latn,Faroese,Latn,latin,66038,80,-34,False
+claude-fable-5-2,kor_Hang,Korean,Hang,rare,66104,17,30,False
+claude-fable-5-2,epo_Latn,Esperanto,Latn,latin,66300,76,-28,False
+claude-fable-5-2,min_Latn,Minangkabau,Latn,latin,66782,157,-108,False
+claude-fable-5-2,ban_Latn,Balinese,Latn,latin,67078,165,-115,False
+claude-fable-5-2,sun_Latn,Sundanese,Latn,latin,67429,107,-56,False
+claude-fable-5-2,lmo_Latn,Lombard,Latn,latin,67438,172,-120,False
+claude-fable-5-2,lit_Latn,Lithuanian,Latn,latin,67488,37,16,False
+claude-fable-5-2,eus_Latn,Basque,Latn,latin,67651,50,4,False
+claude-fable-5-2,srd_Latn,Sardinian,Latn,latin,67977,184,-129,False
+claude-fable-5-2,zsm_Latn,Standard Malay,Latn,latin,68008,42,14,False
+claude-fable-5-2,heb_Hebr,Hebrew,Hebr,rare,68280,32,25,False
+claude-fable-5-2,lij_Latn,Ligurian,Latn,latin,68658,196,-138,False
+claude-fable-5-2,tur_Latn,Turkish,Latn,latin,69036,13,46,False
+claude-fable-5-2,wol_Latn,Wolof,Latn,latin,69283,121,-61,False
+claude-fable-5-2,dyu_Latn,Dyula,Latn,latin,69714,180,-119,False
+claude-fable-5-2,apc_Arab,North Levantine Arabic,Arab,common,69740,135,-73,False
+claude-fable-5-2,lin_Latn,Lingala,Latn,latin,69853,119,-56,False
+claude-fable-5-2,scn_Latn,Sicilian,Latn,latin,70128,164,-100,False
+claude-fable-5-2,luo_Latn,Luo,Latn,latin,70164,162,-97,False
+claude-fable-5-2,bug_Latn,Buginese,Latn,latin,70168,166,-100,False
+claude-fable-5-2,deu_Latn,German,Latn,latin,70193,3,64,False
+claude-fable-5-2,lus_Latn,Mizo,Latn,latin,70343,192,-124,False
+claude-fable-5-2,kaz_Cyrl,Kazakh,Cyrl,common,70568,49,20,False
+claude-fable-5-2,ltg_Latn,Latgalian,Latn,latin,70849,202,-132,False
+claude-fable-5-2,lvs_Latn,Standard Latvian,Latn,latin,71013,41,30,False
+claude-fable-5-2,kir_Cyrl,Kyrgyz,Cyrl,common,71282,66,6,False
+claude-fable-5-2,fin_Latn,Finnish,Latn,latin,71398,28,45,False
+claude-fable-5-2,umb_Latn,Umbundu,Latn,latin,71430,151,-77,False
+claude-fable-5-2,tat_Cyrl,Tatar,Cyrl,common,71521,74,1,False
+claude-fable-5-2,aeb_Arab,Tunisian Arabic,Arab,common,71527,144,-68,False
+claude-fable-5-2,hau_Latn,Hausa,Latn,latin,71859,93,-16,False
+claude-fable-5-2,lug_Latn,Luganda,Latn,latin,71943,120,-42,False
+claude-fable-5-2,als_Latn,Tosk Albanian,Latn,latin,72054,46,33,False
+claude-fable-5-2,ace_Latn,Achinese,Latn,latin,72065,170,-90,False
+claude-fable-5-2,swh_Latn,Swahili,Latn,latin,72204,69,12,False
+claude-fable-5-2,arz_Arab,Egyptian Arabic,Arab,common,72228,134,-52,False
+claude-fable-5-2,szl_Latn,Silesian,Latn,latin,72384,200,-117,False
+claude-fable-5-2,lua_Latn,Luba-Lulua,Latn,latin,72440,149,-65,False
+claude-fable-5-2,tpi_Latn,Tok Pisin,Latn,latin,72492,163,-78,False
+claude-fable-5-2,kmr_Latn,Northern Kurdish,Latn,latin,72909,78,8,False
+claude-fable-5-2,ary_Arab,Moroccan Arabic,Arab,common,72920,137,-50,False
+claude-fable-5-2,acm_Arab,Mesopotamian Arabic,Arab,common,72924,140,-52,False
+claude-fable-5-2,prs_Arab,Dari,Arab,common,73079,150,-61,False
+claude-fable-5-2,crh_Latn,Crimean Tatar,Latn,latin,73216,194,-104,False
+claude-fable-5-2,cjk_Latn,Chokwe,Latn,latin,73526,187,-96,False
+claude-fable-5-2,acq_Arab,Ta'Izzi-Adeni Arabic,Arab,common,73574,145,-53,False
+claude-fable-5-2,ltz_Latn,Luxembourgish,Latn,latin,73612,86,7,False
+claude-fable-5-2,quy_Latn,Ayacucho Quechua,Latn,latin,73994,111,-17,False
+claude-fable-5-2,arb_Arab,Standard Arabic,Arab,common,74130,20,75,False
+claude-fable-5-2,ars_Arab,Najdi Arabic,Arab,common,74240,185,-89,False
+claude-fable-5-2,taq_Latn,Tamasheq,Latn,latin,74475,198,-101,False
+claude-fable-5-2,vie_Latn,Vietnamese,Latn,latin,74548,16,82,False
+claude-fable-5-2,sag_Latn,Sango,Latn,latin,74737,118,-19,False
+claude-fable-5-2,kam_Latn,Kamba,Latn,latin,75231,167,-67,False
+claude-fable-5-2,fij_Latn,Fijian,Latn,latin,75449,125,-24,False
+claude-fable-5-2,grn_Latn,Guarani,Latn,latin,75810,113,-11,False
+claude-fable-5-2,dik_Latn,Southwestern Dinka,Latn,latin,75929,201,-98,False
+claude-fable-5-2,ayr_Latn,Central Aymara,Latn,latin,75935,127,-23,False
+claude-fable-5-2,xho_Latn,Xhosa,Latn,latin,75970,110,-5,False
+claude-fable-5-2,mri_Latn,Maori,Latn,latin,76025,101,5,False
+claude-fable-5-2,nso_Latn,Sepedi,Latn,latin,76212,126,-19,False
+claude-fable-5-2,nya_Latn,Chichewa,Latn,latin,76509,114,-6,False
+claude-fable-5-2,war_Latn,Waray,Latn,latin,77017,100,9,False
+claude-fable-5-2,ilo_Latn,Ilocano,Latn,latin,77290,148,-38,False
+claude-fable-5-2,sna_Latn,Shona,Latn,latin,77338,109,2,False
+claude-fable-5-2,ceb_Latn,Cebuano,Latn,latin,77377,97,15,False
+claude-fable-5-2,uzn_Latn,Northern Uzbek,Latn,latin,77534,57,56,False
+claude-fable-5-2,ssw_Latn,Swati,Latn,latin,77595,130,-16,False
+claude-fable-5-2,tuk_Latn,Turkmen,Latn,latin,77613,89,26,False
+claude-fable-5-2,bel_Cyrl,Belarusian,Cyrl,common,77636,62,54,False
+claude-fable-5-2,mos_Latn,Mossi,Latn,latin,77740,155,-38,False
+claude-fable-5-2,kon_Latn,Kongo,Latn,latin,77868,159,-41,False
+claude-fable-5-2,gle_Latn,Irish,Latn,latin,77983,77,42,False
+claude-fable-5-2,pes_Arab,Iranian Persian,Arab,common,78329,25,95,False
+claude-fable-5-2,run_Latn,Rundi,Latn,latin,78358,124,-3,False
+claude-fable-5-2,azj_Latn,North Azerbaijani,Latn,latin,78389,147,-25,False
+claude-fable-5-2,cym_Latn,Welsh,Latn,latin,78445,70,53,False
+claude-fable-5-2,kmb_Latn,Kimbundu,Latn,latin,78551,156,-32,False
+claude-fable-5-2,zul_Latn,Zulu,Latn,latin,78833,105,20,False
+claude-fable-5-2,knc_Latn,Central Kanuri,Latn,latin,79214,176,-50,False
+claude-fable-5-2,smo_Latn,Samoan,Latn,latin,79230,112,15,False
+claude-fable-5-2,kin_Latn,Kinyarwanda,Latn,latin,79297,95,33,False
+claude-fable-5-2,tgl_Latn,Tagalog,Latn,latin,79823,67,62,False
+claude-fable-5-2,mlt_Latn,Maltese,Latn,latin,79928,91,39,False
+claude-fable-5-2,som_Latn,Somali,Latn,latin,80051,81,50,False
+claude-fable-5-2,azb_Arab,South Azerbaijani,Arab,common,80199,45,87,False
+claude-fable-5-2,kab_Latn,Kabyle,Latn,latin,80246,175,-42,False
+claude-fable-5-2,plt_Latn,Plateau Malagasy,Latn,latin,81157,83,51,False
+claude-fable-5-2,sot_Latn,Sesotho,Latn,latin,81544,115,20,False
+claude-fable-5-2,bak_Cyrl,Bashkir,Cyrl,common,82997,88,48,False
+claude-fable-5-2,tso_Latn,Tsonga,Latn,latin,83666,129,8,False
+claude-fable-5-2,gla_Latn,Scots Gaelic,Latn,latin,83821,99,39,False
+claude-fable-5-2,tsn_Latn,Tswana,Latn,latin,84039,123,16,False
+claude-fable-5-2,khk_Cyrl,Halh Mongolian,Cyrl,common,84435,61,79,False
+claude-fable-5-2,bem_Latn,Bemba,Latn,latin,84500,161,-20,False
+claude-fable-5-2,gaz_Latn,West Central Oromo,Latn,latin,84786,116,26,False
+claude-fable-5-2,ibo_Latn,Igbo,Latn,latin,84903,106,37,False
+claude-fable-5-2,pbt_Arab,Southern Pashto,Arab,common,85311,84,60,False
+claude-fable-5-2,bam_Latn,Bambara,Latn,latin,85715,153,-8,False
+claude-fable-5-2,arb_Latn,Standard Arabic,Latn,latin,85858,21,125,False
+claude-fable-5-2,twi_Latn,Twi,Latn,latin,86248,154,-7,False
+claude-fable-5-2,tgk_Cyrl,Tajik,Cyrl,common,86908,79,69,False
+claude-fable-5-2,kac_Latn,Kachin,Latn,latin,87077,188,-39,False
+claude-fable-5-2,bho_Deva,Bhojpuri,Deva,common,88834,136,14,False
+claude-fable-5-2,hin_Deva,Hindi,Deva,common,89036,34,117,False
+claude-fable-5-2,mag_Deva,Magahi,Deva,common,89174,141,11,False
+claude-fable-5-2,ewe_Latn,Ewe,Latn,latin,90441,178,-25,False
+claude-fable-5-2,awa_Deva,Awadhi,Deva,common,90811,138,16,False
+claude-fable-5-2,hne_Deva,Chhattisgarhi,Deva,common,91474,142,13,False
+claude-fable-5-2,ydd_Hebr,Eastern Yiddish,Hebr,rare,92334,102,54,False
+claude-fable-5-2,tum_Latn,Tumbuka,Latn,latin,92346,181,-24,False
+claude-fable-5-2,aka_Latn,Twi,Latn,latin,92416,122,36,False
+claude-fable-5-2,hye_Armn,Armenian,Armn,rare,92470,55,104,False
+claude-fable-5-2,mai_Deva,Maithili,Deva,common,95459,139,21,False
+claude-fable-5-2,yor_Latn,Yoruba,Latn,latin,96474,104,57,False
+claude-fable-5-2,bjn_Arab,Banjar,Arab,common,96755,169,-7,False
+claude-fable-5-2,npi_Deva,Nepali,Deva,common,96833,43,120,False
+claude-fable-5-2,ace_Arab,Achinese,Arab,common,96993,171,-7,False
+claude-fable-5-2,mar_Deva,Marathi,Deva,common,97152,56,109,False
+claude-fable-5-2,urd_Arab,Urdu,Arab,common,97443,53,113,False
+claude-fable-5-2,kas_Deva,Kashmiri,Deva,common,98059,132,35,False
+claude-fable-5-2,min_Arab,Minangkabau,Arab,common,98247,158,10,False
+claude-fable-5-2,kat_Geor,Georgian,Geor,rare,98722,48,121,False
+claude-fable-5-2,knc_Arab,Central Kanuri,Arab,common,100033,177,-7,False
+claude-fable-5-2,ell_Grek,Greek,Grek,rare,100127,26,145,True
+claude-fable-5-2,san_Deva,Sanskrit,Deva,common,100462,94,78,False
+claude-fable-5-2,ckb_Arab,Sorani Kurdish,Arab,common,100930,146,27,False
+claude-fable-5-2,snd_Arab,Sindhi,Arab,common,100934,98,76,False
+claude-fable-5-2,kik_Latn,Kikuyu,Latn,latin,103092,152,23,False
+claude-fable-5-2,tha_Thai,Thai,Thai,rare,108167,29,147,True
+claude-fable-5-2,ben_Beng,Bengali,Beng,rare,109901,40,137,False
+claude-fable-5-2,kas_Arab,Kashmiri,Arab,common,110099,131,47,False
+claude-fable-5-2,amh_Ethi,Amharic,Ethi,rare,110147,85,94,False
+claude-fable-5-2,guj_Gujr,Gujarati,Gujr,rare,111691,65,115,False
+claude-fable-5-2,tel_Telu,Telugu,Telu,rare,115301,59,122,False
+claude-fable-5-2,fon_Latn,Fon,Latn,latin,118678,179,3,False
+claude-fable-5-2,mni_Beng,Meiteilon (Manipuri),Beng,rare,120618,182,1,False
+claude-fable-5-2,tam_Taml,Tamil,Taml,rare,122782,47,137,False
+claude-fable-5-2,sin_Sinh,Sinhala,Sinh,rare,123955,71,114,False
+claude-fable-5-2,uig_Arab,Uyghur,Arab,common,125669,103,83,False
+claude-fable-5-2,tir_Ethi,Tigrinya,Ethi,rare,125707,117,70,False
+claude-fable-5-2,nus_Latn,Nuer,Latn,latin,130947,190,-2,False
+claude-fable-5-2,asm_Beng,Assamese,Beng,rare,131585,92,97,False
+claude-fable-5-2,kbp_Latn,Kabiyè,Latn,latin,153382,186,4,False
+claude-fable-5-2,mal_Mlym,Malayalam,Mlym,rare,162167,58,133,False
+claude-fable-5-2,lao_Laoo,Lao,Laoo,rare,163696,82,110,False
+claude-fable-5-2,mya_Mymr,Myanmar (Burmese),Mymr,rare,165355,63,130,False
+claude-fable-5-2,khm_Khmr,Khmer,Khmr,rare,170523,68,126,False
+claude-fable-5-2,bod_Tibt,Tibetan,Tibt,rare,189781,108,87,False
+claude-fable-5-2,ory_Orya,Odia,Orya,rare,205156,75,121,False
+claude-fable-5-2,dzo_Tibt,Dzongkha,Tibt,rare,217112,128,69,False
+claude-fable-5-2,kan_Knda,Kannada,Knda,rare,233517,60,138,True
+claude-fable-5-2,pan_Guru,Punjabi,Guru,rare,257978,73,126,False
+claude-fable-5-2,shn_Mymr,Shan,Mymr,rare,284438,173,27,False
+claude-fable-5-2,tzm_Tfng,Central Atlas Tamazight,Tfng,rare,309058,174,27,False
+claude-fable-5-2,taq_Tfng,Tamasheq,Tfng,rare,324483,199,3,False
+claude-fable-5-2,sat_Olck,Santali,Olck,rare,376994,160,43,False
+gpt-6-astra,eng_Latn,English,Latn,latin,25549,1,0,False
+gpt-6-astra,por_Latn,Portuguese,Latn,latin,31321,9,-7,False
+gpt-6-astra,ind_Latn,Indonesian,Latn,latin,31624,15,-12,False
+gpt-6-astra,nld_Latn,Dutch,Latn,latin,31672,12,-8,False
+gpt-6-astra,zho_Hans,Chinese,Hans,rare,32370,7,-2,False
+gpt-6-astra,zsm_Latn,Standard Malay,Latn,latin,33206,42,-36,False
+gpt-6-astra,deu_Latn,German,Latn,latin,33286,3,4,False
+gpt-6-astra,spa_Latn,Spanish,Latn,latin,33590,6,2,False
+gpt-6-astra,glg_Latn,Galician,Latn,latin,33854,54,-45,False
+gpt-6-astra,fra_Latn,French,Latn,latin,34395,5,5,False
+gpt-6-astra,swe_Latn,Swedish,Latn,latin,34563,19,-8,False
+gpt-6-astra,nob_Latn,Norwegian Bokmål,Latn,latin,34609,30,-18,False
+gpt-6-astra,apc_Arab,North Levantine Arabic,Arab,common,34685,135,-122,False
+gpt-6-astra,jav_Latn,Javanese,Latn,latin,34965,90,-76,False
+gpt-6-astra,yue_Hant,Yue Chinese,Hant,rare,34980,133,-118,False
+gpt-6-astra,sun_Latn,Sundanese,Latn,latin,35322,107,-91,False
+gpt-6-astra,arb_Arab,Standard Arabic,Arab,common,35331,20,-3,False
+gpt-6-astra,ars_Arab,Najdi Arabic,Arab,common,35449,185,-167,True
+gpt-6-astra,acq_Arab,Ta'Izzi-Adeni Arabic,Arab,common,35507,145,-126,False
+gpt-6-astra,acm_Arab,Mesopotamian Arabic,Arab,common,35551,140,-120,False
+gpt-6-astra,dan_Latn,Danish,Latn,latin,35622,23,-2,False
+gpt-6-astra,nno_Latn,Norwegian Nynorsk,Latn,latin,35966,64,-42,False
+gpt-6-astra,arz_Arab,Egyptian Arabic,Arab,common,36029,134,-111,False
+gpt-6-astra,hat_Latn,Haitian Creole,Latn,latin,36030,96,-72,False
+gpt-6-astra,ast_Latn,Asturian,Latn,latin,36107,193,-168,True
+gpt-6-astra,zho_Hant,Chinese,Hant,rare,36253,8,18,False
+gpt-6-astra,tur_Latn,Turkish,Latn,latin,36264,13,14,False
+gpt-6-astra,afr_Latn,Afrikaans,Latn,latin,36412,72,-44,False
+gpt-6-astra,aeb_Arab,Tunisian Arabic,Arab,common,36482,144,-115,False
+gpt-6-astra,rus_Cyrl,Russian,Cyrl,common,36602,2,28,False
+gpt-6-astra,bjn_Latn,Banjar,Latn,latin,36877,168,-137,False
+gpt-6-astra,pag_Latn,Pangasinan,Latn,latin,37147,183,-151,True
+gpt-6-astra,ita_Latn,Italian,Latn,latin,37177,10,23,False
+gpt-6-astra,kor_Hang,Korean,Hang,rare,37604,17,17,False
+gpt-6-astra,prs_Arab,Dari,Arab,common,37606,150,-115,False
+gpt-6-astra,cat_Latn,Catalan,Latn,latin,37686,36,0,False
+gpt-6-astra,vie_Latn,Vietnamese,Latn,latin,37806,16,21,False
+gpt-6-astra,swh_Latn,Swahili,Latn,latin,37855,69,-31,False
+gpt-6-astra,heb_Hebr,Hebrew,Hebr,rare,37936,32,7,False
+gpt-6-astra,est_Latn,Estonian,Latn,latin,37959,39,1,False
+gpt-6-astra,hrv_Latn,Croatian,Latn,latin,38024,35,6,False
+gpt-6-astra,ary_Arab,Moroccan Arabic,Arab,common,38030,137,-95,False
+gpt-6-astra,bos_Latn,Bosnian,Latn,latin,38323,44,-1,False
+gpt-6-astra,slv_Latn,Slovenian,Latn,latin,38620,38,6,False
+gpt-6-astra,epo_Latn,Esperanto,Latn,latin,39242,76,-31,False
+gpt-6-astra,min_Latn,Minangkabau,Latn,latin,39250,157,-111,False
+gpt-6-astra,vec_Latn,Venetian,Latn,latin,39262,191,-144,False
+gpt-6-astra,pes_Arab,Iranian Persian,Arab,common,39305,25,23,False
+gpt-6-astra,kea_Latn,Kabuverdianu,Latn,latin,39449,197,-148,False
+gpt-6-astra,fin_Latn,Finnish,Latn,latin,39824,28,22,False
+gpt-6-astra,hau_Latn,Hausa,Latn,latin,39837,93,-42,False
+gpt-6-astra,hin_Deva,Hindi,Deva,common,40296,34,18,False
+gpt-6-astra,lim_Latn,Limburgan,Latn,latin,40387,189,-136,False
+gpt-6-astra,pap_Latn,Papiamento,Latn,latin,40454,195,-141,False
+gpt-6-astra,kaz_Cyrl,Kazakh,Cyrl,common,40497,49,6,False
+gpt-6-astra,oci_Latn,Occitan,Latn,latin,40686,87,-31,False
+gpt-6-astra,ban_Latn,Balinese,Latn,latin,40729,165,-108,False
+gpt-6-astra,ces_Latn,Czech,Latn,latin,40794,14,44,False
+gpt-6-astra,eus_Latn,Basque,Latn,latin,41082,50,9,False
+gpt-6-astra,isl_Latn,Icelandic,Latn,latin,41099,51,9,False
+gpt-6-astra,fuv_Latn,Nigerian Fulfulde,Latn,latin,41243,143,-82,False
+gpt-6-astra,lin_Latn,Lingala,Latn,latin,41312,119,-57,False
+gpt-6-astra,npi_Deva,Nepali,Deva,common,41320,43,20,False
+gpt-6-astra,nya_Latn,Chichewa,Latn,latin,41463,114,-50,False
+gpt-6-astra,ron_Latn,Romanian,Latn,latin,41581,22,43,False
+gpt-6-astra,fao_Latn,Faroese,Latn,latin,41854,80,-14,False
+gpt-6-astra,pol_Latn,Polish,Latn,latin,41885,11,56,False
+gpt-6-astra,ibo_Latn,Igbo,Latn,latin,41999,106,-38,False
+gpt-6-astra,xho_Latn,Xhosa,Latn,latin,42107,110,-41,False
+gpt-6-astra,kir_Cyrl,Kyrgyz,Cyrl,common,42280,66,4,False
+gpt-6-astra,lug_Latn,Luganda,Latn,latin,42347,120,-49,False
+gpt-6-astra,tuk_Latn,Turkmen,Latn,latin,42391,89,-17,False
+gpt-6-astra,jpn_Jpan,Japanese,Jpan,rare,42431,4,69,False
+gpt-6-astra,ceb_Latn,Cebuano,Latn,latin,42537,97,-23,False
+gpt-6-astra,urd_Arab,Urdu,Arab,common,42548,53,22,False
+gpt-6-astra,ltz_Latn,Luxembourgish,Latn,latin,42675,86,-10,False
+gpt-6-astra,lua_Latn,Luba-Lulua,Latn,latin,42867,149,-72,False
+gpt-6-astra,luo_Latn,Luo,Latn,latin,43035,162,-84,False
+gpt-6-astra,slk_Latn,Slovak,Latn,latin,43068,27,52,False
+gpt-6-astra,tgl_Latn,Tagalog,Latn,latin,43120,67,13,False
+gpt-6-astra,som_Latn,Somali,Latn,latin,43310,81,0,False
+gpt-6-astra,sna_Latn,Shona,Latn,latin,43359,109,-27,False
+gpt-6-astra,zul_Latn,Zulu,Latn,latin,43520,105,-22,False
+gpt-6-astra,lit_Latn,Lithuanian,Latn,latin,43583,37,47,False
+gpt-6-astra,snd_Arab,Sindhi,Arab,common,43601,98,-13,False
+gpt-6-astra,mag_Deva,Magahi,Deva,common,43654,141,-55,False
+gpt-6-astra,wol_Latn,Wolof,Latn,latin,43693,121,-34,False
+gpt-6-astra,ben_Beng,Bengali,Beng,rare,43698,40,48,False
+gpt-6-astra,azj_Latn,North Azerbaijani,Latn,latin,43699,147,-58,False
+gpt-6-astra,awa_Deva,Awadhi,Deva,common,43786,138,-48,False
+gpt-6-astra,war_Latn,Waray,Latn,latin,43795,100,-9,False
+gpt-6-astra,bul_Cyrl,Bulgarian,Cyrl,common,43823,31,61,False
+gpt-6-astra,cym_Latn,Welsh,Latn,latin,44031,70,23,False
+gpt-6-astra,kin_Latn,Kinyarwanda,Latn,latin,44044,95,-1,False
+gpt-6-astra,fur_Latn,Friulian,Latn,latin,44132,203,-108,False
+gpt-6-astra,crh_Latn,Crimean Tatar,Latn,latin,44197,194,-98,False
+gpt-6-astra,tso_Latn,Tsonga,Latn,latin,44442,129,-32,False
+gpt-6-astra,hne_Deva,Chhattisgarhi,Deva,common,44718,142,-44,False
+gpt-6-astra,tat_Cyrl,Tatar,Cyrl,common,44728,74,25,False
+gpt-6-astra,umb_Latn,Umbundu,Latn,latin,44763,151,-51,False
+gpt-6-astra,mai_Deva,Maithili,Deva,common,44805,139,-38,False
+gpt-6-astra,bak_Cyrl,Bashkir,Cyrl,common,44839,88,14,False
+gpt-6-astra,kon_Latn,Kongo,Latn,latin,44925,159,-56,False
+gpt-6-astra,ukr_Cyrl,Ukrainian,Cyrl,common,44958,18,86,False
+gpt-6-astra,bho_Deva,Bhojpuri,Deva,common,45084,136,-31,False
+gpt-6-astra,cjk_Latn,Chokwe,Latn,latin,45107,187,-81,False
+gpt-6-astra,uzn_Latn,Northern Uzbek,Latn,latin,45220,57,50,False
+gpt-6-astra,bug_Latn,Buginese,Latn,latin,45250,166,-58,False
+gpt-6-astra,run_Latn,Rundi,Latn,latin,45253,124,-15,False
+gpt-6-astra,mkd_Cyrl,Macedonian,Cyrl,common,45314,52,58,False
+gpt-6-astra,tpi_Latn,Tok Pisin,Latn,latin,45390,163,-52,False
+gpt-6-astra,hun_Latn,Hungarian,Latn,latin,45528,24,88,False
+gpt-6-astra,srp_Cyrl,Serbian,Cyrl,common,45542,33,80,False
+gpt-6-astra,grn_Latn,Guarani,Latn,latin,45569,113,1,False
+gpt-6-astra,srd_Latn,Sardinian,Latn,latin,45659,184,-69,False
+gpt-6-astra,guj_Gujr,Gujarati,Gujr,rare,45711,65,51,False
+gpt-6-astra,lus_Latn,Mizo,Latn,latin,45785,192,-75,False
+gpt-6-astra,ssw_Latn,Swati,Latn,latin,45819,130,-12,False
+gpt-6-astra,pbt_Arab,Southern Pashto,Arab,common,45841,84,35,False
+gpt-6-astra,plt_Latn,Plateau Malagasy,Latn,latin,45883,83,37,False
+gpt-6-astra,kat_Geor,Georgian,Geor,rare,45920,48,73,False
+gpt-6-astra,ace_Latn,Achinese,Latn,latin,45934,170,-48,False
+gpt-6-astra,hye_Armn,Armenian,Armn,rare,45984,55,68,False
+gpt-6-astra,lij_Latn,Ligurian,Latn,latin,46023,196,-72,False
+gpt-6-astra,mri_Latn,Maori,Latn,latin,46230,101,24,False
+gpt-6-astra,sag_Latn,Sango,Latn,latin,46336,118,8,False
+gpt-6-astra,scn_Latn,Sicilian,Latn,latin,46426,164,-37,False
+gpt-6-astra,kam_Latn,Kamba,Latn,latin,46443,167,-39,False
+gpt-6-astra,mar_Deva,Marathi,Deva,common,46575,56,73,False
+gpt-6-astra,quy_Latn,Ayacucho Quechua,Latn,latin,46606,111,19,False
+gpt-6-astra,kmb_Latn,Kimbundu,Latn,latin,46690,156,-25,False
+gpt-6-astra,fij_Latn,Fijian,Latn,latin,46701,125,7,False
+gpt-6-astra,lvs_Latn,Standard Latvian,Latn,latin,46768,41,92,False
+gpt-6-astra,lmo_Latn,Lombard,Latn,latin,46798,172,-38,False
+gpt-6-astra,als_Latn,Tosk Albanian,Latn,latin,46815,46,89,False
+gpt-6-astra,ilo_Latn,Ilocano,Latn,latin,46989,148,-12,False
+gpt-6-astra,sot_Latn,Sesotho,Latn,latin,47057,115,22,False
+gpt-6-astra,dyu_Latn,Dyula,Latn,latin,47148,180,-42,False
+gpt-6-astra,mlt_Latn,Maltese,Latn,latin,47265,91,48,False
+gpt-6-astra,gle_Latn,Irish,Latn,latin,47347,77,63,False
+gpt-6-astra,twi_Latn,Twi,Latn,latin,47457,154,-13,False
+gpt-6-astra,nso_Latn,Sepedi,Latn,latin,47551,126,16,False
+gpt-6-astra,azb_Arab,South Azerbaijani,Arab,common,47607,45,98,False
+gpt-6-astra,dik_Latn,Southwestern Dinka,Latn,latin,48002,201,-57,False
+gpt-6-astra,gaz_Latn,West Central Oromo,Latn,latin,48124,116,29,False
+gpt-6-astra,khk_Cyrl,Halh Mongolian,Cyrl,common,48191,61,85,False
+gpt-6-astra,tgk_Cyrl,Tajik,Cyrl,common,48316,79,68,False
+gpt-6-astra,ltg_Latn,Latgalian,Latn,latin,48495,202,-54,False
+gpt-6-astra,smo_Latn,Samoan,Latn,latin,49052,112,37,False
+gpt-6-astra,ayr_Latn,Central Aymara,Latn,latin,49311,127,23,False
+gpt-6-astra,tsn_Latn,Tswana,Latn,latin,49407,123,28,False
+gpt-6-astra,tel_Telu,Telugu,Telu,rare,49750,59,93,False
+gpt-6-astra,mal_Mlym,Malayalam,Mlym,rare,49894,58,95,False
+gpt-6-astra,szl_Latn,Silesian,Latn,latin,49982,200,-46,False
+gpt-6-astra,bem_Latn,Bemba,Latn,latin,50117,161,-6,False
+gpt-6-astra,tha_Thai,Thai,Thai,rare,50436,29,127,True
+gpt-6-astra,tam_Taml,Tamil,Taml,rare,50464,47,110,False
+gpt-6-astra,gla_Latn,Scots Gaelic,Latn,latin,50821,99,59,False
+gpt-6-astra,kan_Knda,Kannada,Knda,rare,51216,60,99,False
+gpt-6-astra,asm_Beng,Assamese,Beng,rare,51257,92,68,False
+gpt-6-astra,bel_Cyrl,Belarusian,Cyrl,common,51544,62,99,False
+gpt-6-astra,kmr_Latn,Northern Kurdish,Latn,latin,51673,78,84,False
+gpt-6-astra,ydd_Hebr,Eastern Yiddish,Hebr,rare,51835,102,61,False
+gpt-6-astra,bam_Latn,Bambara,Latn,latin,52166,153,11,False
+gpt-6-astra,taq_Latn,Tamasheq,Latn,latin,53128,198,-33,False
+gpt-6-astra,mos_Latn,Mossi,Latn,latin,53194,155,11,False
+gpt-6-astra,aka_Latn,Twi,Latn,latin,53209,122,45,False
+gpt-6-astra,kac_Latn,Kachin,Latn,latin,53369,188,-20,False
+gpt-6-astra,san_Deva,Sanskrit,Deva,common,53374,94,75,False
+gpt-6-astra,tum_Latn,Tumbuka,Latn,latin,53433,181,-11,False
+gpt-6-astra,knc_Latn,Central Kanuri,Latn,latin,53869,176,-5,False
+gpt-6-astra,ell_Grek,Greek,Grek,rare,54538,26,146,True
+gpt-6-astra,kab_Latn,Kabyle,Latn,latin,54713,175,-2,False
+gpt-6-astra,yor_Latn,Yoruba,Latn,latin,55662,104,70,False
+gpt-6-astra,kas_Deva,Kashmiri,Deva,common,56876,132,43,False
+gpt-6-astra,arb_Latn,Standard Arabic,Latn,latin,57371,21,155,False
+gpt-6-astra,ewe_Latn,Ewe,Latn,latin,60628,178,-1,False
+gpt-6-astra,uig_Arab,Uyghur,Arab,common,64098,103,75,False
+gpt-6-astra,bjn_Arab,Banjar,Arab,common,64903,169,10,False
+gpt-6-astra,kas_Arab,Kashmiri,Arab,common,65536,131,49,False
+gpt-6-astra,ace_Arab,Achinese,Arab,common,66314,171,10,False
+gpt-6-astra,min_Arab,Minangkabau,Arab,common,66806,158,24,False
+gpt-6-astra,pan_Guru,Punjabi,Guru,rare,66821,73,110,False
+gpt-6-astra,kik_Latn,Kikuyu,Latn,latin,67385,152,32,False
+gpt-6-astra,knc_Arab,Central Kanuri,Arab,common,70152,177,8,False
+gpt-6-astra,sin_Sinh,Sinhala,Sinh,rare,70240,71,115,False
+gpt-6-astra,ckb_Arab,Sorani Kurdish,Arab,common,70402,146,41,False
+gpt-6-astra,fon_Latn,Fon,Latn,latin,73245,179,9,False
+gpt-6-astra,mni_Beng,Meiteilon (Manipuri),Beng,rare,78016,182,7,False
+gpt-6-astra,mya_Mymr,Myanmar (Burmese),Mymr,rare,81135,63,127,True
+gpt-6-astra,nus_Latn,Nuer,Latn,latin,82519,190,1,False
+gpt-6-astra,khm_Khmr,Khmer,Khmr,rare,85660,68,124,False
+gpt-6-astra,kbp_Latn,Kabiyè,Latn,latin,100827,186,7,False
+gpt-6-astra,ory_Orya,Odia,Orya,rare,127885,75,119,False
+gpt-6-astra,amh_Ethi,Amharic,Ethi,rare,151009,85,110,False
+gpt-6-astra,tir_Ethi,Tigrinya,Ethi,rare,153441,117,79,False
+gpt-6-astra,shn_Mymr,Shan,Mymr,rare,202220,173,24,False
+gpt-6-astra,bod_Tibt,Tibetan,Tibt,rare,208630,108,90,False
+gpt-6-astra,lao_Laoo,Lao,Laoo,rare,211044,82,117,False
+gpt-6-astra,dzo_Tibt,Dzongkha,Tibt,rare,235281,128,72,False
+gpt-6-astra,tzm_Tfng,Central Atlas Tamazight,Tfng,rare,258008,174,27,False
+gpt-6-astra,taq_Tfng,Tamasheq,Tfng,rare,260861,199,3,False
+gpt-6-astra,sat_Olck,Santali,Olck,rare,351843,160,43,False
+tiiuae/Falcon3-7B-Instruct,eng_Latn,English,Latn,latin,27007,1,0,False
+tiiuae/Falcon3-7B-Instruct,por_Latn,Portuguese,Latn,latin,35056,9,-7,False
+tiiuae/Falcon3-7B-Instruct,fra_Latn,French,Latn,latin,37160,5,-2,False
+tiiuae/Falcon3-7B-Instruct,spa_Latn,Spanish,Latn,latin,37386,6,-2,False
+tiiuae/Falcon3-7B-Instruct,glg_Latn,Galician,Latn,latin,38873,54,-49,False
+tiiuae/Falcon3-7B-Instruct,ast_Latn,Asturian,Latn,latin,40584,193,-187,True
+tiiuae/Falcon3-7B-Instruct,pag_Latn,Pangasinan,Latn,latin,41603,183,-176,False
+tiiuae/Falcon3-7B-Instruct,ita_Latn,Italian,Latn,latin,43486,10,-2,False
+tiiuae/Falcon3-7B-Instruct,cat_Latn,Catalan,Latn,latin,44024,36,-27,False
+tiiuae/Falcon3-7B-Instruct,kea_Latn,Kabuverdianu,Latn,latin,44440,197,-187,True
+tiiuae/Falcon3-7B-Instruct,nob_Latn,Norwegian Bokmål,Latn,latin,45066,30,-19,False
+tiiuae/Falcon3-7B-Instruct,hat_Latn,Haitian Creole,Latn,latin,45468,96,-84,False
+tiiuae/Falcon3-7B-Instruct,pap_Latn,Papiamento,Latn,latin,45825,195,-182,True
+tiiuae/Falcon3-7B-Instruct,nno_Latn,Norwegian Nynorsk,Latn,latin,45978,64,-50,False
+tiiuae/Falcon3-7B-Instruct,ind_Latn,Indonesian,Latn,latin,46283,15,0,False
+tiiuae/Falcon3-7B-Instruct,dan_Latn,Danish,Latn,latin,46493,23,-7,False
+tiiuae/Falcon3-7B-Instruct,vec_Latn,Venetian,Latn,latin,46506,191,-174,False
+tiiuae/Falcon3-7B-Instruct,swe_Latn,Swedish,Latn,latin,46751,19,-1,False
+tiiuae/Falcon3-7B-Instruct,jav_Latn,Javanese,Latn,latin,46884,90,-71,False
+tiiuae/Falcon3-7B-Instruct,oci_Latn,Occitan,Latn,latin,47033,87,-67,False
+tiiuae/Falcon3-7B-Instruct,nld_Latn,Dutch,Latn,latin,47045,12,9,False
+tiiuae/Falcon3-7B-Instruct,bjn_Latn,Banjar,Latn,latin,47055,168,-146,False
+tiiuae/Falcon3-7B-Instruct,afr_Latn,Afrikaans,Latn,latin,47282,72,-49,False
+tiiuae/Falcon3-7B-Instruct,fuv_Latn,Nigerian Fulfulde,Latn,latin,47746,143,-119,False
+tiiuae/Falcon3-7B-Instruct,zsm_Latn,Standard Malay,Latn,latin,47793,42,-17,False
+tiiuae/Falcon3-7B-Instruct,min_Latn,Minangkabau,Latn,latin,47852,157,-131,False
+tiiuae/Falcon3-7B-Instruct,fur_Latn,Friulian,Latn,latin,47860,203,-176,False
+tiiuae/Falcon3-7B-Instruct,deu_Latn,German,Latn,latin,48376,3,25,False
+tiiuae/Falcon3-7B-Instruct,ban_Latn,Balinese,Latn,latin,48550,165,-136,False
+tiiuae/Falcon3-7B-Instruct,sun_Latn,Sundanese,Latn,latin,48685,107,-77,False
+tiiuae/Falcon3-7B-Instruct,luo_Latn,Luo,Latn,latin,48995,162,-131,False
+tiiuae/Falcon3-7B-Instruct,epo_Latn,Esperanto,Latn,latin,49300,76,-44,False
+tiiuae/Falcon3-7B-Instruct,lim_Latn,Limburgan,Latn,latin,49713,189,-156,False
+tiiuae/Falcon3-7B-Instruct,wol_Latn,Wolof,Latn,latin,49739,121,-87,False
+tiiuae/Falcon3-7B-Instruct,eus_Latn,Basque,Latn,latin,49745,50,-15,False
+tiiuae/Falcon3-7B-Instruct,lin_Latn,Lingala,Latn,latin,49821,119,-83,False
+tiiuae/Falcon3-7B-Instruct,lua_Latn,Luba-Lulua,Latn,latin,49882,149,-112,False
+tiiuae/Falcon3-7B-Instruct,srd_Latn,Sardinian,Latn,latin,50885,184,-146,False
+tiiuae/Falcon3-7B-Instruct,swh_Latn,Swahili,Latn,latin,50958,69,-30,False
+tiiuae/Falcon3-7B-Instruct,est_Latn,Estonian,Latn,latin,51107,39,1,False
+tiiuae/Falcon3-7B-Instruct,lus_Latn,Mizo,Latn,latin,51464,192,-151,False
+tiiuae/Falcon3-7B-Instruct,hrv_Latn,Croatian,Latn,latin,51721,35,7,False
+tiiuae/Falcon3-7B-Instruct,lug_Latn,Luganda,Latn,latin,51751,120,-77,False
+tiiuae/Falcon3-7B-Instruct,slv_Latn,Slovenian,Latn,latin,51819,38,6,False
+tiiuae/Falcon3-7B-Instruct,hau_Latn,Hausa,Latn,latin,52062,93,-48,False
+tiiuae/Falcon3-7B-Instruct,kon_Latn,Kongo,Latn,latin,52213,159,-113,False
+tiiuae/Falcon3-7B-Instruct,ceb_Latn,Cebuano,Latn,latin,52328,97,-50,False
+tiiuae/Falcon3-7B-Instruct,cjk_Latn,Chokwe,Latn,latin,52368,187,-139,False
+tiiuae/Falcon3-7B-Instruct,ace_Latn,Achinese,Latn,latin,52389,170,-121,False
+tiiuae/Falcon3-7B-Instruct,bos_Latn,Bosnian,Latn,latin,52478,44,6,False
+tiiuae/Falcon3-7B-Instruct,scn_Latn,Sicilian,Latn,latin,52528,164,-113,False
+tiiuae/Falcon3-7B-Instruct,bug_Latn,Buginese,Latn,latin,52529,166,-114,False
+tiiuae/Falcon3-7B-Instruct,umb_Latn,Umbundu,Latn,latin,52582,151,-98,False
+tiiuae/Falcon3-7B-Instruct,lij_Latn,Ligurian,Latn,latin,53066,196,-142,False
+tiiuae/Falcon3-7B-Instruct,dyu_Latn,Dyula,Latn,latin,53127,180,-125,False
+tiiuae/Falcon3-7B-Instruct,ltz_Latn,Luxembourgish,Latn,latin,53405,86,-30,False
+tiiuae/Falcon3-7B-Instruct,ron_Latn,Romanian,Latn,latin,53456,22,35,False
+tiiuae/Falcon3-7B-Instruct,quy_Latn,Ayacucho Quechua,Latn,latin,53479,111,-53,False
+tiiuae/Falcon3-7B-Instruct,tgl_Latn,Tagalog,Latn,latin,53558,67,-8,False
+tiiuae/Falcon3-7B-Instruct,sag_Latn,Sango,Latn,latin,53608,118,-58,False
+tiiuae/Falcon3-7B-Instruct,zho_Hans,Chinese,Hans,rare,53804,7,54,False
+tiiuae/Falcon3-7B-Instruct,war_Latn,Waray,Latn,latin,53883,100,-38,False
+tiiuae/Falcon3-7B-Instruct,xho_Latn,Xhosa,Latn,latin,54143,110,-47,False
+tiiuae/Falcon3-7B-Instruct,ilo_Latn,Ilocano,Latn,latin,54352,148,-84,False
+tiiuae/Falcon3-7B-Instruct,fin_Latn,Finnish,Latn,latin,54411,28,37,False
+tiiuae/Falcon3-7B-Instruct,tpi_Latn,Tok Pisin,Latn,latin,54565,163,-97,False
+tiiuae/Falcon3-7B-Instruct,nya_Latn,Chichewa,Latn,latin,54696,114,-47,False
+tiiuae/Falcon3-7B-Instruct,sna_Latn,Shona,Latn,latin,54729,109,-41,False
+tiiuae/Falcon3-7B-Instruct,kmb_Latn,Kimbundu,Latn,latin,54868,156,-87,False
+tiiuae/Falcon3-7B-Instruct,lmo_Latn,Lombard,Latn,latin,55317,172,-102,False
+tiiuae/Falcon3-7B-Instruct,run_Latn,Rundi,Latn,latin,55940,124,-53,False
+tiiuae/Falcon3-7B-Instruct,ssw_Latn,Swati,Latn,latin,56155,130,-58,False
+tiiuae/Falcon3-7B-Instruct,som_Latn,Somali,Latn,latin,56248,81,-8,False
+tiiuae/Falcon3-7B-Instruct,fao_Latn,Faroese,Latn,latin,56357,80,-6,False
+tiiuae/Falcon3-7B-Instruct,fij_Latn,Fijian,Latn,latin,56422,125,-50,False
+tiiuae/Falcon3-7B-Instruct,ayr_Latn,Central Aymara,Latn,latin,56601,127,-51,False
+tiiuae/Falcon3-7B-Instruct,kin_Latn,Kinyarwanda,Latn,latin,56622,95,-18,False
+tiiuae/Falcon3-7B-Instruct,kam_Latn,Kamba,Latn,latin,56929,167,-89,False
+tiiuae/Falcon3-7B-Instruct,zul_Latn,Zulu,Latn,latin,57050,105,-26,False
+tiiuae/Falcon3-7B-Instruct,grn_Latn,Guarani,Latn,latin,57156,113,-33,False
+tiiuae/Falcon3-7B-Instruct,nso_Latn,Sepedi,Latn,latin,57184,126,-45,False
+tiiuae/Falcon3-7B-Instruct,uzn_Latn,Northern Uzbek,Latn,latin,57224,57,25,False
+tiiuae/Falcon3-7B-Instruct,sot_Latn,Sesotho,Latn,latin,57444,115,-32,False
+tiiuae/Falcon3-7B-Instruct,lit_Latn,Lithuanian,Latn,latin,57626,37,47,False
+tiiuae/Falcon3-7B-Instruct,cym_Latn,Welsh,Latn,latin,57923,70,15,False
+tiiuae/Falcon3-7B-Instruct,plt_Latn,Plateau Malagasy,Latn,latin,57991,83,3,False
+tiiuae/Falcon3-7B-Instruct,kmr_Latn,Northern Kurdish,Latn,latin,58035,78,9,False
+tiiuae/Falcon3-7B-Instruct,taq_Latn,Tamasheq,Latn,latin,58059,198,-110,False
+tiiuae/Falcon3-7B-Instruct,dik_Latn,Southwestern Dinka,Latn,latin,58473,201,-112,False
+tiiuae/Falcon3-7B-Instruct,yue_Hant,Yue Chinese,Hant,rare,58485,133,-43,False
+tiiuae/Falcon3-7B-Instruct,ltg_Latn,Latgalian,Latn,latin,58626,202,-111,False
+tiiuae/Falcon3-7B-Instruct,tso_Latn,Tsonga,Latn,latin,58692,129,-37,False
+tiiuae/Falcon3-7B-Instruct,isl_Latn,Icelandic,Latn,latin,58975,51,42,False
+tiiuae/Falcon3-7B-Instruct,bem_Latn,Bemba,Latn,latin,59324,161,-67,False
+tiiuae/Falcon3-7B-Instruct,tur_Latn,Turkish,Latn,latin,59372,13,82,False
+tiiuae/Falcon3-7B-Instruct,tsn_Latn,Tswana,Latn,latin,59799,123,-27,False
+tiiuae/Falcon3-7B-Instruct,mri_Latn,Maori,Latn,latin,59842,101,-4,False
+tiiuae/Falcon3-7B-Instruct,kac_Latn,Kachin,Latn,latin,59862,188,-90,False
+tiiuae/Falcon3-7B-Instruct,smo_Latn,Samoan,Latn,latin,60175,112,-13,False
+tiiuae/Falcon3-7B-Instruct,ces_Latn,Czech,Latn,latin,60176,14,86,False
+tiiuae/Falcon3-7B-Instruct,slk_Latn,Slovak,Latn,latin,60249,27,74,False
+tiiuae/Falcon3-7B-Instruct,gaz_Latn,West Central Oromo,Latn,latin,60403,116,-14,False
+tiiuae/Falcon3-7B-Instruct,twi_Latn,Twi,Latn,latin,60494,154,-51,False
+tiiuae/Falcon3-7B-Instruct,zho_Hant,Chinese,Hant,rare,60584,8,96,False
+tiiuae/Falcon3-7B-Instruct,gle_Latn,Irish,Latn,latin,61047,77,28,False
+tiiuae/Falcon3-7B-Instruct,knc_Latn,Central Kanuri,Latn,latin,61499,176,-70,False
+tiiuae/Falcon3-7B-Instruct,hun_Latn,Hungarian,Latn,latin,61500,24,83,False
+tiiuae/Falcon3-7B-Instruct,crh_Latn,Crimean Tatar,Latn,latin,61621,194,-86,False
+tiiuae/Falcon3-7B-Instruct,mos_Latn,Mossi,Latn,latin,61757,155,-46,False
+tiiuae/Falcon3-7B-Instruct,kab_Latn,Kabyle,Latn,latin,61792,175,-65,False
+tiiuae/Falcon3-7B-Instruct,szl_Latn,Silesian,Latn,latin,61883,200,-89,False
+tiiuae/Falcon3-7B-Instruct,lvs_Latn,Standard Latvian,Latn,latin,62070,41,71,False
+tiiuae/Falcon3-7B-Instruct,pol_Latn,Polish,Latn,latin,62504,11,102,False
+tiiuae/Falcon3-7B-Instruct,bam_Latn,Bambara,Latn,latin,63144,153,-39,False
+tiiuae/Falcon3-7B-Instruct,gla_Latn,Scots Gaelic,Latn,latin,63711,99,16,False
+tiiuae/Falcon3-7B-Instruct,als_Latn,Tosk Albanian,Latn,latin,64463,46,70,False
+tiiuae/Falcon3-7B-Instruct,arb_Latn,Standard Arabic,Latn,latin,64529,21,96,False
+tiiuae/Falcon3-7B-Instruct,aka_Latn,Twi,Latn,latin,65648,122,-4,False
+tiiuae/Falcon3-7B-Instruct,mlt_Latn,Maltese,Latn,latin,65849,91,28,False
+tiiuae/Falcon3-7B-Instruct,tum_Latn,Tumbuka,Latn,latin,66500,181,-61,False
+tiiuae/Falcon3-7B-Instruct,tuk_Latn,Turkmen,Latn,latin,67448,89,32,False
+tiiuae/Falcon3-7B-Instruct,ewe_Latn,Ewe,Latn,latin,70206,178,-56,False
+tiiuae/Falcon3-7B-Instruct,ibo_Latn,Igbo,Latn,latin,71072,106,17,False
+tiiuae/Falcon3-7B-Instruct,jpn_Jpan,Japanese,Jpan,rare,75253,4,120,False
+tiiuae/Falcon3-7B-Instruct,azj_Latn,North Azerbaijani,Latn,latin,75486,147,-22,False
+tiiuae/Falcon3-7B-Instruct,apc_Arab,North Levantine Arabic,Arab,common,81111,135,-9,False
+tiiuae/Falcon3-7B-Instruct,yor_Latn,Yoruba,Latn,latin,82523,104,23,False
+tiiuae/Falcon3-7B-Instruct,ary_Arab,Moroccan Arabic,Arab,common,83718,137,-9,False
+tiiuae/Falcon3-7B-Instruct,aeb_Arab,Tunisian Arabic,Arab,common,84177,144,-15,False
+tiiuae/Falcon3-7B-Instruct,arz_Arab,Egyptian Arabic,Arab,common,84866,134,-4,False
+tiiuae/Falcon3-7B-Instruct,heb_Hebr,Hebrew,Hebr,rare,85003,32,99,False
+tiiuae/Falcon3-7B-Instruct,acm_Arab,Mesopotamian Arabic,Arab,common,85137,140,-8,False
+tiiuae/Falcon3-7B-Instruct,acq_Arab,Ta'Izzi-Adeni Arabic,Arab,common,86035,145,-12,False
+tiiuae/Falcon3-7B-Instruct,kik_Latn,Kikuyu,Latn,latin,86150,152,-18,False
+tiiuae/Falcon3-7B-Instruct,vie_Latn,Vietnamese,Latn,latin,86225,16,119,False
+tiiuae/Falcon3-7B-Instruct,arb_Arab,Standard Arabic,Arab,common,87516,20,116,False
+tiiuae/Falcon3-7B-Instruct,ars_Arab,Najdi Arabic,Arab,common,87613,185,-48,False
+tiiuae/Falcon3-7B-Instruct,fon_Latn,Fon,Latn,latin,88579,179,-41,False
+tiiuae/Falcon3-7B-Instruct,prs_Arab,Dari,Arab,common,93715,150,-11,False
+tiiuae/Falcon3-7B-Instruct,azb_Arab,South Azerbaijani,Arab,common,95652,45,95,False
+tiiuae/Falcon3-7B-Instruct,nus_Latn,Nuer,Latn,latin,95897,190,-49,False
+tiiuae/Falcon3-7B-Instruct,kor_Hang,Korean,Hang,rare,97330,17,125,False
+tiiuae/Falcon3-7B-Instruct,knc_Arab,Central Kanuri,Arab,common,98629,177,-34,False
+tiiuae/Falcon3-7B-Instruct,pes_Arab,Iranian Persian,Arab,common,99516,25,119,False
+tiiuae/Falcon3-7B-Instruct,ace_Arab,Achinese,Arab,common,100662,171,-26,False
+tiiuae/Falcon3-7B-Instruct,bjn_Arab,Banjar,Arab,common,102495,169,-23,False
+tiiuae/Falcon3-7B-Instruct,min_Arab,Minangkabau,Arab,common,104234,158,-11,False
+tiiuae/Falcon3-7B-Instruct,snd_Arab,Sindhi,Arab,common,106869,98,50,False
+tiiuae/Falcon3-7B-Instruct,pbt_Arab,Southern Pashto,Arab,common,108691,84,65,False
+tiiuae/Falcon3-7B-Instruct,bul_Cyrl,Bulgarian,Cyrl,common,110896,31,119,False
+tiiuae/Falcon3-7B-Instruct,srp_Cyrl,Serbian,Cyrl,common,114136,33,118,False
+tiiuae/Falcon3-7B-Instruct,kbp_Latn,Kabiyè,Latn,latin,115091,186,-34,False
+tiiuae/Falcon3-7B-Instruct,mkd_Cyrl,Macedonian,Cyrl,common,115617,52,101,False
+tiiuae/Falcon3-7B-Instruct,rus_Cyrl,Russian,Cyrl,common,119752,2,152,True
+tiiuae/Falcon3-7B-Instruct,kir_Cyrl,Kyrgyz,Cyrl,common,120621,66,89,False
+tiiuae/Falcon3-7B-Instruct,ukr_Cyrl,Ukrainian,Cyrl,common,121101,18,138,False
+tiiuae/Falcon3-7B-Instruct,tat_Cyrl,Tatar,Cyrl,common,121119,74,83,False
+tiiuae/Falcon3-7B-Instruct,kas_Deva,Kashmiri,Deva,common,121780,132,26,False
+tiiuae/Falcon3-7B-Instruct,hne_Deva,Chhattisgarhi,Deva,common,122332,142,17,False
+tiiuae/Falcon3-7B-Instruct,urd_Arab,Urdu,Arab,common,122571,53,107,False
+tiiuae/Falcon3-7B-Instruct,mag_Deva,Magahi,Deva,common,122691,141,20,False
+tiiuae/Falcon3-7B-Instruct,kaz_Cyrl,Kazakh,Cyrl,common,124007,49,113,False
+tiiuae/Falcon3-7B-Instruct,bho_Deva,Bhojpuri,Deva,common,124863,136,27,False
+tiiuae/Falcon3-7B-Instruct,mai_Deva,Maithili,Deva,common,125926,139,25,False
+tiiuae/Falcon3-7B-Instruct,hin_Deva,Hindi,Deva,common,126739,34,131,False
+tiiuae/Falcon3-7B-Instruct,awa_Deva,Awadhi,Deva,common,127671,138,28,False
+tiiuae/Falcon3-7B-Instruct,san_Deva,Sanskrit,Deva,common,127877,94,73,False
+tiiuae/Falcon3-7B-Instruct,ydd_Hebr,Eastern Yiddish,Hebr,rare,128789,102,66,False
+tiiuae/Falcon3-7B-Instruct,kas_Arab,Kashmiri,Arab,common,129585,131,38,False
+tiiuae/Falcon3-7B-Instruct,bel_Cyrl,Belarusian,Cyrl,common,129765,62,108,False
+tiiuae/Falcon3-7B-Instruct,ckb_Arab,Sorani Kurdish,Arab,common,130230,146,25,False
+tiiuae/Falcon3-7B-Instruct,bak_Cyrl,Bashkir,Cyrl,common,131556,88,84,False
+tiiuae/Falcon3-7B-Instruct,npi_Deva,Nepali,Deva,common,132064,43,130,False
+tiiuae/Falcon3-7B-Instruct,tgk_Cyrl,Tajik,Cyrl,common,133942,79,95,False
+tiiuae/Falcon3-7B-Instruct,khk_Cyrl,Halh Mongolian,Cyrl,common,134435,61,114,False
+tiiuae/Falcon3-7B-Instruct,ell_Grek,Greek,Grek,rare,136445,26,150,True
+tiiuae/Falcon3-7B-Instruct,mar_Deva,Marathi,Deva,common,137858,56,121,False
+tiiuae/Falcon3-7B-Instruct,uig_Arab,Uyghur,Arab,common,143968,103,75,False
+tiiuae/Falcon3-7B-Instruct,amh_Ethi,Amharic,Ethi,rare,157919,85,94,False
+tiiuae/Falcon3-7B-Instruct,tir_Ethi,Tigrinya,Ethi,rare,159176,117,63,False
+tiiuae/Falcon3-7B-Instruct,tha_Thai,Thai,Thai,rare,171471,29,152,True
+tiiuae/Falcon3-7B-Instruct,taq_Tfng,Tamasheq,Tfng,rare,178041,199,-17,False
+tiiuae/Falcon3-7B-Instruct,ben_Beng,Bengali,Beng,rare,178476,40,143,False
+tiiuae/Falcon3-7B-Instruct,tzm_Tfng,Central Atlas Tamazight,Tfng,rare,181901,174,10,False
+tiiuae/Falcon3-7B-Instruct,asm_Beng,Assamese,Beng,rare,186424,92,93,False
+tiiuae/Falcon3-7B-Instruct,mni_Beng,Meiteilon (Manipuri),Beng,rare,203486,182,4,False
+tiiuae/Falcon3-7B-Instruct,tel_Telu,Telugu,Telu,rare,217361,59,128,False
+tiiuae/Falcon3-7B-Instruct,tam_Taml,Tamil,Taml,rare,220229,47,141,False
+tiiuae/Falcon3-7B-Instruct,pan_Guru,Punjabi,Guru,rare,225626,73,116,False
+tiiuae/Falcon3-7B-Instruct,hye_Armn,Armenian,Armn,rare,240331,55,135,False
+tiiuae/Falcon3-7B-Instruct,guj_Gujr,Gujarati,Gujr,rare,240817,65,126,False
+tiiuae/Falcon3-7B-Instruct,lao_Laoo,Lao,Laoo,rare,249375,82,110,False
+tiiuae/Falcon3-7B-Instruct,kat_Geor,Georgian,Geor,rare,255196,48,145,False
+tiiuae/Falcon3-7B-Instruct,ory_Orya,Odia,Orya,rare,260489,75,119,False
+tiiuae/Falcon3-7B-Instruct,mal_Mlym,Malayalam,Mlym,rare,267169,58,137,False
+tiiuae/Falcon3-7B-Instruct,khm_Khmr,Khmer,Khmr,rare,301455,68,128,False
+tiiuae/Falcon3-7B-Instruct,mya_Mymr,Myanmar (Burmese),Mymr,rare,301810,63,134,False
+tiiuae/Falcon3-7B-Instruct,sin_Sinh,Sinhala,Sinh,rare,314892,71,127,False
+tiiuae/Falcon3-7B-Instruct,sat_Olck,Santali,Olck,rare,327279,160,39,False
+tiiuae/Falcon3-7B-Instruct,kan_Knda,Kannada,Knda,rare,343568,60,140,False
+tiiuae/Falcon3-7B-Instruct,shn_Mymr,Shan,Mymr,rare,388431,173,28,False
+tiiuae/Falcon3-7B-Instruct,bod_Tibt,Tibetan,Tibt,rare,418464,108,94,False
+tiiuae/Falcon3-7B-Instruct,dzo_Tibt,Dzongkha,Tibt,rare,458413,128,75,False
